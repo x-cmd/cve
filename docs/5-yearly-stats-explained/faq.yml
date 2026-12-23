@@ -4,14 +4,35 @@ id: x-cve-5-yearly-stats-explained
   - name:
       en: columns
       cn: 字段
+      es: "columnas"
+      ja: "列"
+      de: "Spalten"
+      ko: "열"
+      pl: "kolumny"
+      pt-br: "colunas"
+      pt-pt: "colunas"
     qa:
       - id: total-row
         question:
           en: What does the **Total** row mean?
           cn: **Total** 行是什么意思？
+          es: "¿Qué significa la fila **Total**?"
+          ja: "**Total** 行は何を表しますか？"
+          de: "Was bedeutet die Zeile **Total**?"
+          ko: "**Total** 행은 무엇을 의미합니까?"
+          pl: "Co oznacza wiersz **Total**?"
+          pt-br: "O que significa a linha **Total**?"
+          pt-pt: "O que significa a linha **Total**?"
         answer:
           en: Sum of CVEs across all years, weighted-average score across scored CVEs. Grows monotonically — withdrawn CVEs are dropped retroactively from the per-year files but the historical years keep their counts.
           cn: 所有年份 CVE 数量的总和，已打分 CVE 的加权平均分。单调增长——撤销的 CVE 会从 per-year 文件里回溯删除，但历史年份保留原计数。
+          es: "La suma de los CVE de todos los años y la puntuación media ponderada de los CVE puntuados. Crece de forma monótona: los CVE retirados se eliminan retroactivamente de los archivos anuales, pero los años históricos conservan sus recuentos."
+          ja: "全年の CVE の合計件数と、スコアのある CVE 全体の加重平均スコアです。値は単調に増加します。取り下げられた CVE は年別ファイルから遡って削除されますが、過去の年の件数は維持されます。"
+          de: "Die Summe der CVEs aller Jahre und der gewichtete Durchschnitts-Score über alle bewerteten CVEs. Sie wächst monoton — zurückgezogene CVEs werden nachträglich aus den Jahresdateien entfernt, die historischen Jahre behalten jedoch ihre Zählwerte."
+          ko: "전체 연도의 CVE 합계와, 점수가 있는 CVE 전체의 가중 평균 점수입니다. 단조 증가합니다. 철회된 CVE는 연도별 파일에서 소급하여 제거되지만 과거 연도의 건수는 유지됩니다."
+          pl: "Suma CVE ze wszystkich lat i średnia ważona ocen z rekordów, które je mają. Rośnie monotonicznie: wycofane CVE są wstecznie usuwane z plików rocznych, ale liczby dla minionych lat pozostają bez zmian."
+          pt-br: "A soma dos CVEs de todos os anos e a média ponderada das pontuações dos CVEs pontuados. Cresce de forma monotônica — CVEs retirados são removidos retroativamente dos arquivos anuais, mas os anos históricos mantêm suas contagens."
+          pt-pt: "A soma dos CVEs de todos os anos e a média ponderada das pontuações dos CVEs pontuados. Cresce de forma monótona — os CVEs retirados são removidos retroativamente dos ficheiros anuais, mas os anos históricos mantêm as suas contagens."
         confidence: 9
         reference:
           - docs/5-yearly-stats-explained.en.md
@@ -20,9 +41,23 @@ id: x-cve-5-yearly-stats-explained
         question:
           en: What does "YTD" mean on the current-year row?
           cn: 当前年份行的「YTD」是什么意思？
+          es: "¿Qué significa «YTD» en la fila del año en curso?"
+          ja: "当年の行にある「YTD」とは何ですか？"
+          de: "Was bedeutet „YTD“ in der Zeile des laufenden Jahres?"
+          ko: "올해 행의 \"YTD\"는 무엇을 의미합니까?"
+          pl: "Co oznacza „YTD” w wierszu bieżącego roku?"
+          pt-br: "O que significa \"YTD\" na linha do ano atual?"
+          pt-pt: "O que significa «YTD» na linha do ano em curso?"
         answer:
           en: Year-to-date. The 2026 row's count is partial — only counts CVEs published through today. Compare with 2025 only after Dec 31.
           cn: Year-to-date（年初至今）。2026 行的计数是局部的——只算到今天为止发布的 CVE。跟 2025 对比要等 12 月 31 日之后。
+          es: "«Year-to-date», es decir, lo acumulado en lo que va de año. El recuento de la fila de 2026 es parcial: solo incluye los CVE publicados hasta hoy. No lo compares con 2025 hasta después del 31 de diciembre."
+          ja: "年初来（year-to-date）のことです。2026年の行の件数は途中経過で、今日までに公開された CVE だけを数えています。2025年との比較は、12月31日を過ぎてからにしてください。"
+          de: "Year-to-date, also seit Jahresbeginn. Die Zahl in der Zeile 2026 ist unvollständig — sie zählt nur die bis heute veröffentlichten CVEs. Vergleichen Sie erst nach dem 31. Dezember mit 2025."
+          ko: "연초부터 현재까지(year-to-date)라는 뜻입니다. 2026년 행의 건수는 부분 집계로, 오늘까지 공개된 CVE만 셉니다. 2025년과의 비교는 12월 31일이 지난 후에 하십시오."
+          pl: "Year-to-date, czyli od początku roku do dziś. Liczba w wierszu 2026 jest niepełna, bo obejmuje tylko CVE opublikowane do dzisiaj. Z rokiem 2025 porównuj ją dopiero po 31 grudnia."
+          pt-br: "Year-to-date, ou seja, o acumulado no ano. A contagem da linha de 2026 é parcial — só conta os CVEs publicados até hoje. Compare com 2025 somente depois de 31 de dezembro."
+          pt-pt: "Year-to-date (desde o início do ano até à data). A contagem da linha de 2026 é parcial — só inclui os CVEs publicados até hoje. Compara com 2025 apenas depois de 31 de dezembro."
         confidence: 9
         reference:
           - docs/5-yearly-stats-explained.en.md
@@ -31,9 +66,23 @@ id: x-cve-5-yearly-stats-explained
         question:
           en: Why does Avg score show `—` for some years?
           cn: 为什么有些年份的 Avg score 显示 — ？
+          es: "¿Por qué Avg score muestra `—` en algunos años?"
+          ja: "一部の年で Avg score が `—` になるのはなぜですか？"
+          de: "Warum zeigt Avg score bei manchen Jahren `—`?"
+          ko: "일부 연도의 Avg score가 `—`로 표시되는 이유는 무엇입니까?"
+          pl: "Dlaczego dla niektórych lat Avg score pokazuje `—`?"
+          pt-br: "Por que Avg score mostra `—` em alguns anos?"
+          pt-pt: "Porque é que Avg score mostra `—` em alguns anos?"
         answer:
           en: No scored CVEs in that year (mostly 2000 — pre-CNA era, no CVSS published). Em-dash (—) instead of 0.0 or NaN keeps the column visually stable and clearly distinguishes "no data" from "all zeros".
           cn: 该年份没有已打分 CVE（主要是 2000 年——前 CNA 时代，没发布 CVSS）。用破折号（—）而不是 0.0 或 NaN，让列在视觉上稳定，并清楚区分「无数据」和「全 0」。
+          es: "Porque no hay CVE puntuados ese año (sobre todo 2000: época anterior a las CNA, sin CVSS publicado). Usar una raya (—) en lugar de 0.0 o NaN mantiene la columna visualmente estable y distingue con claridad «sin datos» de «todo ceros»."
+          ja: "その年にスコアのある CVE がないためです（主に2000年。CNA 制度以前の時代で、CVSS は公開されていません）。0.0 や NaN ではなくダッシュ（—）にすることで、列の見た目が安定し、「データなし」と「すべてゼロ」を明確に区別できます。"
+          de: "In diesem Jahr gibt es keine bewerteten CVEs (vor allem 2000 — Ära vor den CNAs, kein CVSS veröffentlicht). Der Geviertstrich (—) anstelle von 0.0 oder NaN hält die Spalte optisch ruhig und unterscheidet klar zwischen „keine Daten“ und „alles Nullen“."
+          ko: "해당 연도에 점수가 있는 CVE가 없기 때문입니다(주로 2000년. CNA 이전 시대라 공개된 CVSS가 없습니다). 0.0이나 NaN 대신 em 대시(—)를 사용하면 열이 시각적으로 안정되고 \"데이터 없음\"과 \"모두 0\"이 명확히 구분됩니다."
+          pl: "W danym roku żadne CVE nie ma oceny (dotyczy to głównie roku 2000, z epoki przed CNA, bez opublikowanych ocen CVSS). Pauza (—) zamiast 0.0 lub NaN utrzymuje kolumnę w czytelnej formie i wyraźnie odróżnia „brak danych” od „samych zer”."
+          pt-br: "Não há CVEs pontuados naquele ano (principalmente 2000 — era pré-CNA, sem CVSS publicado). O travessão (—), em vez de 0.0 ou NaN, mantém a coluna visualmente estável e distingue claramente \"sem dados\" de \"tudo zero\"."
+          pt-pt: "Não há CVEs pontuados nesse ano (sobretudo 2000 — era pré-CNA, sem CVSS publicado). O travessão (—), em vez de 0.0 ou NaN, mantém a coluna visualmente estável e distingue claramente «sem dados» de «tudo zeros»."
         confidence: 9
         reference:
           - docs/5-yearly-stats-explained.en.md
@@ -42,9 +91,23 @@ id: x-cve-5-yearly-stats-explained
         question:
           en: Why does Scored / CVEs not equal 100% for older years?
           cn: 为什么旧年份的 Scored / CVEs 不是 100%？
+          es: "¿Por qué Scored / CVEs no llega al 100% en los años más antiguos?"
+          ja: "古い年で Scored / CVEs が100%にならないのはなぜですか？"
+          de: "Warum ist Scored / CVEs bei älteren Jahren nicht gleich 100 %?"
+          ko: "오래된 연도에서 Scored / CVEs가 100%가 아닌 이유는 무엇입니까?"
+          pl: "Dlaczego w starszych latach Scored / CVEs nie wynosi 100%?"
+          pt-br: "Por que Scored / CVEs não dá 100% nos anos mais antigos?"
+          pt-pt: "Porque é que Scored / CVEs não é igual a 100% nos anos mais antigos?"
         answer:
           en: CVSS v2.0 was published in 2007; pre-2007 CVEs and CNAs that didn't publish CVSS scores leave the column empty. Modern years (2024+) are ~98% scored.
           cn: CVSS v2.0 2007 年才发布；2007 年以前的 CVE 和不发布 CVSS 的 CNA 把分留空。现代年份（2024+）大约 98% 已打分。
+          es: "CVSS v2.0 se publicó en 2007; los CVE anteriores a 2007 y las CNA que no publicaban puntuaciones CVSS dejan la columna vacía. En los años recientes (2024+), ~98% tienen puntuación."
+          ja: "CVSS v2.0 が公開されたのは2007年です。2007年より前の CVE や、CVSS スコアを公開しなかった CNA の分は、この列が空になります。近年（2024+）は約98%にスコアがあります。"
+          de: "CVSS v2.0 wurde 2007 veröffentlicht; bei CVEs von vor 2007 und bei CNAs, die keine CVSS-Scores veröffentlicht haben, bleibt die Spalte leer. Die neueren Jahrgänge (2024+) sind zu ~98 % bewertet."
+          ko: "CVSS v2.0은 2007년에 발표되었습니다. 2007년 이전 CVE와 CVSS 점수를 공개하지 않은 CNA의 경우 이 열이 비어 있습니다. 최근 연도(2024+)는 ~98%에 점수가 있습니다."
+          pl: "CVSS v2.0 opublikowano w 2007 roku. CVE sprzed 2007 roku oraz rekordy od CNA, które nie publikowały ocen CVSS, mają tę kolumnę pustą. W ostatnich rocznikach (2024+) oceniono ~98% rekordów."
+          pt-br: "O CVSS v2.0 foi publicado em 2007; CVEs anteriores a 2007 e CNAs que não publicaram pontuações CVSS deixam a coluna vazia. Os anos recentes (2024+) têm ~98% de pontuados."
+          pt-pt: "O CVSS v2.0 foi publicado em 2007; os CVEs anteriores a 2007 e as CNAs que não publicaram pontuações CVSS deixam a coluna vazia. Os anos recentes (2024+) têm ~98% de CVEs pontuados."
         confidence: 9
         reference:
           - docs/5-yearly-stats-explained.en.md
@@ -52,14 +115,35 @@ id: x-cve-5-yearly-stats-explained
   - name:
       en: trends
       cn: 趋势
+      es: "tendencias"
+      ja: "傾向"
+      de: "Trends"
+      ko: "추세"
+      pl: "trendy"
+      pt-br: "tendências"
+      pt-pt: "tendências"
     qa:
       - id: doubling
         question:
           en: Is CVE volume really doubling every 5 years?
           cn: CVE 量真的是每 5 年翻一倍吗？
+          es: "¿De verdad el volumen de CVE se duplica cada 5 años?"
+          ja: "CVE の件数は本当に5年ごとに倍増しているのですか？"
+          de: "Verdoppelt sich das CVE-Volumen wirklich alle 5 Jahre?"
+          ko: "CVE 건수가 정말 5년마다 두 배로 늘고 있습니까?"
+          pl: "Czy liczba CVE naprawdę podwaja się co 5 lat?"
+          pt-br: "O volume de CVEs está mesmo dobrando a cada 5 anos?"
+          pt-pt: "O volume de CVEs está mesmo a duplicar de 5 em 5 anos?"
         answer:
           en: Roughly. 2018: ~16k → 2023: ~30k → 2026 YTD: ~56k. The growth is partly real (more software, more eyes) and partly structural (more CNAs, lower reporting bar).
           cn: 大致如此。2018: ~16k → 2023: ~30k → 2026 至今: ~56k。增长部分是真实的（更多软件、更多关注），部分是结构性的（更多 CNA、报告门槛降低）。
+          es: "Más o menos. 2018: ~16k → 2023: ~30k → 2026 YTD: ~56k. El crecimiento es en parte real (más software, más ojos mirando) y en parte estructural (más CNA, un umbral más bajo para reportar)."
+          ja: "おおむねそうです。2018年: 約1万6千件 → 2023年: 約3万件 → 2026年 YTD: 約5万6千件。増加の一部は実態を反映したもの（ソフトウェアの増加、監視の目の増加）で、一部は構造的な要因（CNA の増加、報告のハードル低下）によるものです。"
+          de: "Ungefähr. 2018: ~16k → 2023: ~30k → 2026 YTD: ~56k. Das Wachstum ist teils echt (mehr Software, mehr prüfende Augen) und teils strukturell (mehr CNAs, niedrigere Meldeschwelle)."
+          ko: "대략 그렇습니다. 2018: ~16k → 2023: ~30k → 2026 YTD: ~56k입니다. 증가분의 일부는 실제 증가(더 많은 소프트웨어, 더 많은 감시의 눈)이고 일부는 구조적 요인(더 많은 CNA, 낮아진 보고 문턱)입니다."
+          pl: "Mniej więcej. 2018: ~16 tys. → 2023: ~30 tys. → 2026 YTD: ~56 tys. Ten wzrost jest częściowo rzeczywisty (więcej oprogramowania, więcej patrzących oczu), a częściowo strukturalny (więcej CNA, niższy próg zgłaszania)."
+          pt-br: "Mais ou menos. 2018: ~16k → 2023: ~30k → 2026 YTD: ~56k. O crescimento é em parte real (mais software, mais gente olhando) e em parte estrutural (mais CNAs, barreira menor para reportar)."
+          pt-pt: "Aproximadamente. 2018: ~16k → 2023: ~30k → 2026 YTD: ~56k. O crescimento é em parte real (mais software, mais olhos) e em parte estrutural (mais CNAs, fasquia mais baixa para reportar)."
         confidence: 8
         reference:
           - docs/5-yearly-stats-explained.en.md
@@ -68,9 +152,23 @@ id: x-cve-5-yearly-stats-explained
         question:
           en: What scanning cadence should I use?
           cn: 我应该用多频繁的扫描节奏？
+          es: "¿Con qué frecuencia debo escanear?"
+          ja: "スキャンはどのくらいの頻度で実施すべきですか？"
+          de: "In welchem Rhythmus sollte ich scannen?"
+          ko: "스캔 주기는 어떻게 정해야 합니까?"
+          pl: "Jak często należy skanować?"
+          pt-br: "Com que frequência devo fazer varreduras?"
+          pt-pt: "Com que frequência devo fazer análises de vulnerabilidades?"
         answer:
           en: If your scanning is annual, you're 6-12 months behind. Quarterly catches most. Monthly matches the cadence of NVD CPE dictionary updates. Continuous matches this repo's 4-hour refresh.
           cn: 年度扫描会落后 6-12 个月。季度能赶上大部分。月份匹配 NVD CPE 字典的更新频率。持续匹配本仓库 4 小时刷新。
+          es: "Si escaneas una vez al año, vas con 6-12 meses de retraso. Con un escaneo trimestral se detecta la mayoría. Uno mensual sigue el ritmo de las actualizaciones del diccionario CPE de NVD. El escaneo continuo va a la par de la actualización cada 4 horas de este repositorio."
+          ja: "年1回のスキャンでは、6-12か月の遅れが生じます。四半期ごとなら大半を捕捉できます。月次なら NVD の CPE 辞書の更新頻度に合います。継続的なスキャンなら、このリポジトリの4時間ごとの更新に追従できます。"
+          de: "Wenn Sie nur jährlich scannen, hinken Sie 6-12 Monate hinterher. Vierteljährliche Scans erfassen das meiste. Monatliche entsprechen dem Aktualisierungsrhythmus des NVD CPE Dictionary. Kontinuierliches Scannen entspricht dem 4-Stunden-Refresh dieses Repositorys."
+          ko: "연 1회 스캔한다면 6-12개월 뒤처져 있는 것입니다. 분기별이면 대부분을 잡아냅니다. 월별은 NVD CPE 사전의 업데이트 주기와 맞습니다. 지속적 스캔은 이 저장소의 4시간 갱신 주기와 맞습니다."
+          pl: "Jeśli skanujesz raz w roku, masz 6-12 miesięcy opóźnienia. Skanowanie co kwartał wyłapie większość. Comiesięczne odpowiada rytmowi aktualizacji słownika CPE w NVD. Ciągłe dorównuje odświeżaniu tego repozytorium co 4 godziny."
+          pt-br: "Se a sua varredura é anual, você está 6-12 meses atrasado. A trimestral pega a maior parte. A mensal acompanha a cadência das atualizações do dicionário CPE do NVD. A contínua acompanha a atualização de 4 em 4 horas deste repositório."
+          pt-pt: "Se as tuas análises forem anuais, estás 6-12 meses atrasado. Uma periodicidade trimestral apanha a maioria. Uma mensal acompanha o ritmo das atualizações do dicionário CPE da NVD. Uma análise contínua acompanha a atualização de 4 em 4 horas deste repositório."
         confidence: 9
         reference:
           - docs/0-cve-for-ai-builders.en.md
@@ -78,11 +176,25 @@ id: x-cve-5-yearly-stats-explained
   - name:
       en: id gaps
       cn: 序号跳号
+      es: "huecos en los id"
+      ja: "ID の欠番"
+      de: "ID-Lücken"
+      ko: "id 공백"
+      pl: "luki w numeracji id"
+      pt-br: "lacunas de id"
+      pt-pt: "lacunas nos id"
     qa:
       - id: why-gap-rows-vs-max-id
         question:
           en: Why does cve-2015.tsv have 8,110 rows but a max CVE id of 1,142,857?
           cn: 为什么 cve-2015.tsv 只有 8,110 行但最大 CVE id 是 1,142,857？
+          es: "¿Por qué cve-2015.tsv tiene 8110 filas pero un id de CVE máximo de 1.142.857?"
+          ja: "cve-2015.tsv の行数は 8,110 なのに、CVE ID の最大値が 1,142,857 なのはなぜですか？"
+          de: "Warum hat cve-2015.tsv 8.110 Zeilen, aber eine höchste CVE-ID von 1.142.857?"
+          ko: "cve-2015.tsv는 행이 8,110개인데 최대 CVE id가 1,142,857인 이유는 무엇입니까?"
+          pl: "Dlaczego cve-2015.tsv ma 8110 wierszy, a maksymalne id CVE to 1,142,857?"
+          pt-br: "Por que o cve-2015.tsv tem 8.110 linhas, mas um id de CVE máximo de 1.142.857?"
+          pt-pt: "Porque é que o cve-2015.tsv tem 8110 linhas, mas um id CVE máximo de 1 142 857?"
         answer:
           en: |
             In 2014-2019, MITRE assigned large reserved id blocks to the big CNAs (Microsoft, Apple, Adobe, Google, Oracle), and each CNA filled only a fraction. Concrete shape of 2014 (verified against the upstream `cvelistV5` JSON tree):
@@ -128,6 +240,160 @@ id: x-cve-5-yearly-stats-explained
             | 2026 YTD | 56,167 | 90,679 | 34,512 | 38% |
 
             2020 之后跳号稳定在 38-53%——预留号段 + REJECT（撤回）+ 重复合并。这也是 per-year TSV 按 NNNN 整数（不是字典序）排序的原因，CVE-2026-10000 才能出现在它该在的位置。
+          es: |
+            Entre 2014 y 2019, MITRE asignó grandes bloques de id reservados a las principales CNA (Microsoft, Apple, Adobe, Google, Oracle), y cada CNA solo llenó una fracción. Forma concreta de 2014 (verificada contra el árbol JSON upstream de `cvelistV5`):
+
+            | Rango NNNN de 2014 | Filas | Propietario probable |
+            | --- | ---: | --- |
+            | 1 – 9,999 | 8.162 | general / CNA pequeñas |
+            | 10,000 – 19,999 | 102 | Microsoft (reservado) |
+            | 20,000 – 99,999 | 0 | (ninguna CNA lo llenó) |
+            | 100,000 – 109,999 | 39 | Microsoft (rango medio) |
+            | 120,000 – 125,127 | 123 | Apple (bloque de finales de 2014) |
+
+            Así que el hueco del 93% en 2014 (8426 filas frente a un id máximo de 125.128) se debe principalmente a dos grandes bloques reservados para Microsoft y Apple, de los que cada uno solo se llenó en un 1-2%. El hueco del 99% en 2015 sigue el mismo patrón.
+
+            | Año | Filas | NNNN máx. | Hueco | % de hueco |
+            | ---- | ---: | ------: | --: | ----: |
+            | 2014 | 8.426 | 125.128 | 116.702 | 93% |
+            | 2015 | 8.110 | 1.142.857 | 1.134.747 | 99% |
+            | 2018 | 16.187 | 1.999.047 | 1.982.860 | 99% |
+            | 2024 | 38.450 | 58.382 | 19.932 | 34% |
+            | 2026 YTD | 56.167 | 90.679 | 34.512 | 38% |
+
+            Después de 2020, el hueco se estabilizó en un 38-53%: bloques reservados + registros REJECT (retirados) + deduplicación por fusión de duplicados. Por eso el TSV de cada año está ordenado por el entero NNNN (no lexicográficamente), de modo que CVE-2026-10000 aparece donde realmente le corresponde.
+          ja: |
+            2014〜2019 年には、MITRE が大手 CNA（Microsoft、Apple、Adobe、Google、Oracle）に大きな予約 ID ブロックを割り当てていましたが、各 CNA が実際に使ったのはそのごく一部でした。2014 年の具体的な内訳は次のとおりです（上流の `cvelistV5` JSON ツリーで検証済み）。
+
+            | 2014 年の NNNN の範囲 | 行数 | 割り当て先（推定） |
+            | --- | ---: | --- |
+            | 1 – 9,999 | 8,162 | 一般 / 小規模 CNA |
+            | 10,000 – 19,999 | 102 | Microsoft（予約済み） |
+            | 20,000 – 99,999 | 0 | （どの CNA も未使用） |
+            | 100,000 – 109,999 | 39 | Microsoft（中間帯） |
+            | 120,000 – 125,127 | 123 | Apple（2014 年後半のブロック） |
+
+            つまり、2014 年の 93% の欠番（行数 8,426 に対して最大 ID は 125,128）の大部分は、Microsoft と Apple 向けに予約された 2 つの大きなブロックが、それぞれ 1〜2% しか使われなかったことによるものです。2015 年の 99% の欠番も同じ構図です。
+
+            | 年 | 行数 | NNNN の最大値 | 欠番数 | 欠番率 |
+            | ---- | ---: | ------: | --: | ----: |
+            | 2014 | 8,426 | 125,128 | 116,702 | 93% |
+            | 2015 | 8,110 | 1,142,857 | 1,134,747 | 99% |
+            | 2018 | 16,187 | 1,999,047 | 1,982,860 | 99% |
+            | 2024 | 38,450 | 58,382 | 19,932 | 34% |
+            | 2026 YTD | 56,167 | 90,679 | 34,512 | 38% |
+
+            2020 年より後は、欠番率は 38〜53% に落ち着いています。内訳は、予約ブロック、REJECT（取り下げ）レコード、重複の統合による除去です。年ごとの TSV が NNNN の整数値順（辞書順ではなく）に並べられているのはこのためで、CVE-2026-10000 も本来の位置に現れます。
+          de: |
+            Von 2014 bis 2019 wies MITRE den großen CNAs (Microsoft, Apple, Adobe, Google, Oracle) große reservierte ID-Blöcke zu, und jede CNA füllte nur einen Bruchteil davon. So sieht 2014 konkret aus (anhand des Upstream-JSON-Baums `cvelistV5` verifiziert):
+
+            | NNNN-Bereich 2014 | Zeilen | Wahrscheinlicher Inhaber |
+            | --- | ---: | --- |
+            | 1 – 9,999 | 8,162 | allgemein / kleine CNAs |
+            | 10,000 – 19,999 | 102 | Microsoft (reserviert) |
+            | 20,000 – 99,999 | 0 | (von keiner CNA gefüllt) |
+            | 100,000 – 109,999 | 39 | Microsoft (mittlerer Bereich) |
+            | 120,000 – 125,127 | 123 | Apple (Block von Ende 2014) |
+
+            Die Lücke von 93 % im Jahr 2014 (8.426 Zeilen bei einer höchsten ID von 125.128) geht also größtenteils auf zwei große, für Microsoft und Apple reservierte Blöcke zurück, die jeweils nur zu 1–2 % gefüllt wurden. Die Lücke von 99 % im Jahr 2015 folgt demselben Muster.
+
+            | Jahr | Zeilen | Max. NNNN | Lücke | Lücke in % |
+            | ---- | ---: | ------: | --: | ----: |
+            | 2014 | 8.426 | 125.128 | 116.702 | 93 % |
+            | 2015 | 8.110 | 1.142.857 | 1.134.747 | 99 % |
+            | 2018 | 16.187 | 1.999.047 | 1.982.860 | 99 % |
+            | 2024 | 38.450 | 58.382 | 19.932 | 34 % |
+            | 2026 YTD | 56.167 | 90.679 | 34.512 | 38 % |
+
+            Nach 2020 pendelte sich die Lücke bei 38–53 % ein: reservierte Blöcke + REJECT-Einträge (zurückgezogen) + Deduplizierung durch Zusammenführen von Duplikaten. Deshalb ist die TSV-Datei jedes Jahres nach NNNN als Ganzzahl sortiert (nicht lexikografisch), sodass CVE-2026-10000 dort auftaucht, wo es tatsächlich hingehört.
+          ko: |
+            2014-2019년에 MITRE는 대형 CNA(Microsoft, Apple, Adobe, Google, Oracle)에 큰 id 예약 블록을 할당했지만, 각 CNA는 그중 일부만 채웠습니다. 2014년의 구체적인 분포는 다음과 같습니다(업스트림 `cvelistV5` JSON 트리와 대조해 검증함).
+
+            | 2014 NNNN 범위 | 행 수 | 추정 소유자 |
+            | --- | ---: | --- |
+            | 1 – 9,999 | 8,162 | 일반 / 소규모 CNA |
+            | 10,000 – 19,999 | 102 | Microsoft(예약) |
+            | 20,000 – 99,999 | 0 | (채운 CNA 없음) |
+            | 100,000 – 109,999 | 39 | Microsoft(중간 범위) |
+            | 120,000 – 125,127 | 123 | Apple(2014년 말 블록) |
+
+            따라서 2014년의 93% 공백(행 8,426개, 최대 id 125,128)은 대부분 Microsoft와 Apple용으로 예약된 두 개의 큰 블록이 각각 1-2%만 채워진 결과입니다. 2015년의 99% 공백도 같은 양상입니다.
+
+            | 연도 | 행 수 | 최대 NNNN | 공백 | 공백 % |
+            | ---- | ---: | ------: | --: | ----: |
+            | 2014 | 8,426 | 125,128 | 116,702 | 93% |
+            | 2015 | 8,110 | 1,142,857 | 1,134,747 | 99% |
+            | 2018 | 16,187 | 1,999,047 | 1,982,860 | 99% |
+            | 2024 | 38,450 | 58,382 | 19,932 | 34% |
+            | 2026 YTD | 56,167 | 90,679 | 34,512 | 38% |
+
+            2020년 이후에는 공백이 38-53% 수준으로 자리 잡았으며, 원인은 예약 블록 + REJECT(철회) 레코드 + 중복 병합에 따른 중복 제거입니다. 연도별 TSV를 (사전순이 아니라) NNNN 정수값으로 정렬하는 것도 이 때문이며, 그 덕분에 CVE-2026-10000이 실제로 있어야 할 위치에 나타납니다.
+          pl: |
+            W latach 2014-2019 MITRE przydzielał dużym CNA (Microsoft, Apple, Adobe, Google, Oracle) spore bloki zarezerwowanych id, a każde CNA wykorzystywało tylko ich ułamek. Konkretny rozkład dla 2014 (zweryfikowany z drzewem JSON w upstreamowym `cvelistV5`):
+
+            | Zakres NNNN w 2014 | Wiersze | Prawdopodobny właściciel |
+            | --- | ---: | --- |
+            | 1 – 9999 | 8162 | ogólne / małe CNA |
+            | 10 000 – 19 999 | 102 | Microsoft (zarezerwowane) |
+            | 20 000 – 99 999 | 0 | (żadne CNA nic tu nie wypełniło) |
+            | 100 000 – 109 999 | 39 | Microsoft (środkowy zakres) |
+            | 120 000 – 125 127 | 123 | Apple (blok z końca 2014) |
+
+            93-procentowa luka w 2014 (8426 wierszy przy maksymalnym id 125,128) to więc głównie dwa duże bloki zarezerwowane dla Microsoftu i Apple, z których każdy wypełniono zaledwie w 1-2%. 99-procentowa luka w 2015 ma taki sam kształt.
+
+            | Rok | Wiersze | Maks. NNNN | Luka | Luka % |
+            | ---- | ---: | ------: | --: | ----: |
+            | 2014 | 8426 | 125,128 | 116 702 | 93% |
+            | 2015 | 8110 | 1,142,857 | 1 134 747 | 99% |
+            | 2018 | 16 187 | 1,999,047 | 1 982 860 | 99% |
+            | 2024 | 38 450 | 58,382 | 19 932 | 34% |
+            | 2026 YTD | 56 167 | 90,679 | 34 512 | 38% |
+
+            Po 2020 roku luka ustabilizowała się na poziomie 38-53% — zarezerwowane bloki + rekordy REJECT (wycofane) + deduplikacja przez scalanie duplikatów. Dlatego roczne pliki TSV są sortowane według NNNN jako liczby całkowitej (a nie leksykograficznie), więc CVE-2026-10000 pojawia się tam, gdzie faktycznie powinno.
+          pt-br: |
+            Entre 2014 e 2019, a MITRE atribuiu grandes blocos de ids reservados às principais CNAs (Microsoft, Apple, Adobe, Google, Oracle), e cada CNA preencheu apenas uma fração deles. O formato concreto de 2014 (verificado na árvore JSON do `cvelistV5` upstream):
+
+            | Faixa de NNNN em 2014 | Linhas | Provável dono |
+            | --- | ---: | --- |
+            | 1 – 9.999 | 8.162 | CNAs gerais / pequenas |
+            | 10.000 – 19.999 | 102 | Microsoft (reservado) |
+            | 20.000 – 99.999 | 0 | (nenhuma CNA preencheu) |
+            | 100.000 – 109.999 | 39 | Microsoft (faixa intermediária) |
+            | 120.000 – 125.127 | 123 | Apple (bloco do fim de 2014) |
+
+            Ou seja, a lacuna de 93% em 2014 (8.426 linhas contra um id máximo de 125.128) se deve principalmente a dois grandes blocos reservados para a Microsoft e a Apple, cada um com apenas 1-2% preenchido. A lacuna de 99% em 2015 segue o mesmo formato.
+
+            | Ano | Linhas | NNNN máx. | Lacuna | Lacuna % |
+            | ---- | ---: | ------: | --: | ----: |
+            | 2014 | 8.426 | 125.128 | 116.702 | 93% |
+            | 2015 | 8.110 | 1.142.857 | 1.134.747 | 99% |
+            | 2018 | 16.187 | 1.999.047 | 1.982.860 | 99% |
+            | 2024 | 38.450 | 58.382 | 19.932 | 34% |
+            | 2026 YTD | 56.167 | 90.679 | 34.512 | 38% |
+
+            Depois de 2020, a lacuna se estabilizou em 38-53%: blocos reservados + registros REJECT (retirados) + deduplicação por fusão de duplicatas. É por isso que o TSV de cada ano é ordenado pelo inteiro NNNN (e não em ordem lexicográfica), de modo que o CVE-2026-10000 aparece onde realmente deve estar.
+          pt-pt: |
+            Entre 2014 e 2019, a MITRE atribuiu grandes blocos de ids reservados às principais CNA (Microsoft, Apple, Adobe, Google, Oracle), e cada CNA preencheu apenas uma fração. Retrato concreto de 2014 (verificado na árvore JSON upstream do `cvelistV5`):
+
+            | Intervalo NNNN de 2014 | Linhas | Provável titular |
+            | --- | ---: | --- |
+            | 1 – 9,999 | 8162 | geral / CNA pequenas |
+            | 10,000 – 19,999 | 102 | Microsoft (reservado) |
+            | 20,000 – 99,999 | 0 | (nenhuma CNA preencheu) |
+            | 100,000 – 109,999 | 39 | Microsoft (gama intermédia) |
+            | 120,000 – 125,127 | 123 | Apple (bloco do final de 2014) |
+
+            Assim, a lacuna de 93% em 2014 (8426 linhas contra um id máximo de 125 128) deve-se sobretudo a dois grandes blocos reservados para a Microsoft e a Apple, dos quais cada uma preencheu apenas 1-2%. A lacuna de 99% em 2015 segue o mesmo padrão.
+
+            | Ano | Linhas | NNNN máx. | Lacuna | Lacuna % |
+            | ---- | ---: | ------: | --: | ----: |
+            | 2014 | 8426 | 125 128 | 116 702 | 93% |
+            | 2015 | 8110 | 1 142 857 | 1 134 747 | 99% |
+            | 2018 | 16 187 | 1 999 047 | 1 982 860 | 99% |
+            | 2024 | 38 450 | 58 382 | 19 932 | 34% |
+            | 2026 YTD | 56 167 | 90 679 | 34 512 | 38% |
+
+            Depois de 2020, a lacuna estabilizou nos 38-53% — blocos reservados + registos REJECT (retirados) + deduplicação por fusão de duplicados. É por isso que o TSV de cada ano está ordenado pelo inteiro NNNN (e não lexicograficamente), pelo que o CVE-2026-10000 aparece no sítio onde realmente pertence.
         confidence: 9
         reference:
           - docs/5-yearly-stats-explained.en.md
@@ -136,9 +402,23 @@ id: x-cve-5-yearly-stats-explained
         question:
           en: Does the id gap affect my queries?
           cn: 序号跳号会影响我的查询吗？
+          es: "¿Afecta el hueco de id a mis consultas?"
+          ja: "ID の欠番はクエリに影響しますか？"
+          de: "Wirkt sich die ID-Lücke auf meine Abfragen aus?"
+          ko: "id 공백이 제 쿼리에 영향을 줍니까?"
+          pl: "Czy luka w numeracji id wpływa na moje zapytania?"
+          pt-br: "A lacuna de ids afeta minhas consultas?"
+          pt-pt: "A lacuna nos id afeta as minhas consultas?"
         answer:
           en: No. The TSV is a list of actual rows; querying by CVE id, by CWE, or by vendor/product works the same whether the gap is 38% or 99%. `x cve info CVE-2026-10000` returns NotFound cleanly because the row genuinely doesn't exist (vs. waiting on a reserved slot).
           cn: 不会。TSV 是实际行列表，按 CVE id、CWE、vendor/product 查询都一样，无论是 38% 还是 99% 跳号。`x cve info CVE-2026-10000` 直接返回 NotFound，因为该行确实不存在（不是还在等预留号段填上）。
+          es: "No. El TSV es una lista de filas reales; consultar por id de CVE, por CWE o por proveedor/producto funciona igual tanto si el hueco es del 38% como del 99%. `x cve info CVE-2026-10000` devuelve NotFound limpiamente porque la fila de verdad no existe (no es que esté esperando en un hueco reservado)."
+          ja: "影響しません。TSV は実在する行を列挙したもので、欠番率が 38% でも 99% でも、CVE ID、CWE、ベンダー/製品によるクエリの動作は変わりません。`x cve info CVE-2026-10000` は素直に NotFound を返します。これは予約枠が埋まるのを待っているからではなく、その行が実際に存在しないためです。"
+          de: "Nein. Die TSV-Datei ist eine Liste tatsächlich vorhandener Zeilen; Abfragen nach CVE-ID, CWE oder Hersteller/Produkt funktionieren gleich, ob die Lücke 38 % oder 99 % beträgt. `x cve info CVE-2026-10000` liefert sauber NotFound zurück, weil die Zeile wirklich nicht existiert (statt auf einen reservierten Platz zu warten)."
+          ko: "아닙니다. TSV는 실제 행의 목록이므로, 공백이 38%든 99%든 CVE id, CWE, vendor/product 기준 조회는 똑같이 동작합니다. `x cve info CVE-2026-10000`은 해당 행이 실제로 존재하지 않으므로 깔끔하게 NotFound를 반환합니다(예약 슬롯이 채워지기를 기다리는 것이 아닙니다)."
+          pl: "Nie. TSV to lista faktycznie istniejących wierszy; zapytania po id CVE, po CWE czy po dostawcy/produkcie działają tak samo, niezależnie od tego, czy luka wynosi 38%, czy 99%. `x cve info CVE-2026-10000` po prostu zwraca NotFound, bo taki wiersz naprawdę nie istnieje (a nie dlatego, że czeka na zarezerwowany slot)."
+          pt-br: "Não. O TSV é uma lista de linhas que realmente existem; consultar por id de CVE, por CWE ou por fornecedor/produto funciona do mesmo jeito, seja a lacuna de 38% ou de 99%. `x cve info CVE-2026-10000` retorna NotFound normalmente porque a linha de fato não existe (em vez de ficar esperando por um slot reservado)."
+          pt-pt: "Não. O TSV é uma lista de linhas que existem de facto; consultar por id CVE, por CWE ou por fornecedor/produto funciona da mesma forma, quer a lacuna seja de 38% ou de 99%. O `x cve info CVE-2026-10000` devolve NotFound sem problemas porque a linha realmente não existe (em vez de estar à espera de um lugar reservado)."
         confidence: 9
         reference:
           - docs/5-yearly-stats-explained.en.md

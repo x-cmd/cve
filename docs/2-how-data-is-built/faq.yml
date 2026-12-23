@@ -4,14 +4,35 @@ id: x-cve-2-how-data-is-built
   - name:
       en: scripts
       cn: 脚本
+      es: "scripts"
+      ja: "スクリプト"
+      de: "Skripte"
+      ko: "스크립트"
+      pl: "skrypty"
+      pt-br: "scripts"
+      pt-pt: "scripts"
     qa:
       - id: which-script
         question:
           en: Which script produces the latest-10 table on the README?
           cn: README 顶部的最新 10 条 CVE 表是哪个脚本生成的？
+          es: "¿Qué script genera la tabla latest-10 del README?"
+          ja: "READMEの最新10件の表を生成するのはどのスクリプトですか？"
+          de: "Welches Skript erzeugt die Tabelle mit den 10 neuesten Einträgen in der README?"
+          ko: "README의 최신 10건 표는 어떤 스크립트가 만드나요?"
+          pl: "Który skrypt generuje w README tabelę 10 najnowszych?"
+          pt-br: "Qual script gera a tabela dos 10 mais recentes no README?"
+          pt-pt: "Que script produz a tabela dos 10 mais recentes no README?"
         answer:
           en: '.x-cmd/latest.py. It reads only the head of each per-year TSV (sorted desc by NNNN within year), takes rows until it has N, and emits report/cve.latest-N.report.{tsv,md}.'
           cn: .x-cmd/latest.py。它只读每个 per-year TSV 的头部（按 NNNN 倒序），凑够 N 条，输出 report/cve.latest-N.report.{tsv,md}。
+          es: ".x-cmd/latest.py. Lee solo el principio de cada TSV anual (ordenado de forma descendente por NNNN dentro del año), toma filas hasta reunir N y genera report/cve.latest-N.report.{tsv,md}."
+          ja: ".x-cmd/latest.pyです。年別の各TSV（年内はNNNNの降順でソート済み）の先頭部分だけを読み、N件になるまで行を取得して、report/cve.latest-N.report.{tsv,md}を出力します。"
+          de: ".x-cmd/latest.py. Es liest nur den Anfang jeder Jahres-TSV (innerhalb des Jahres absteigend nach NNNN sortiert), übernimmt Zeilen, bis es N beisammen hat, und gibt report/cve.latest-N.report.{tsv,md} aus."
+          ko: ".x-cmd/latest.py입니다. 각 연도별 TSV(연도 내에서 NNNN 내림차순 정렬)의 앞부분만 읽어 N개가 될 때까지 행을 가져온 뒤, report/cve.latest-N.report.{tsv,md}를 출력합니다."
+          pl: ".x-cmd/latest.py. Czyta tylko początek każdego rocznego pliku TSV (w obrębie roku posortowanego malejąco po NNNN), pobiera wiersze, aż zbierze N, i tworzy report/cve.latest-N.report.{tsv,md}."
+          pt-br: ".x-cmd/latest.py. Ele lê apenas o início de cada TSV anual (ordenado de forma decrescente por NNNN dentro do ano), coleta linhas até chegar a N e gera report/cve.latest-N.report.{tsv,md}."
+          pt-pt: ".x-cmd/latest.py. Lê apenas o início de cada TSV anual (ordenado por NNNN de forma descendente dentro do ano), recolhe linhas até ter N e gera report/cve.latest-N.report.{tsv,md}."
         confidence: 9
         reference:
           - docs/2-how-data-is-built.en.md
@@ -20,9 +41,23 @@ id: x-cve-2-how-data-is-built
         question:
           en: Which script produces the Top CWE rankings?
           cn: Top CWE 排名是哪个脚本生成的？
+          es: "¿Qué script genera los rankings Top de CWE?"
+          ja: "CWEのTopランキングを生成するのはどのスクリプトですか？"
+          de: "Welches Skript erzeugt die Top-CWE-Rankings?"
+          ko: "Top CWE 순위는 어떤 스크립트가 만드나요?"
+          pl: "Który skrypt generuje rankingi Top CWE?"
+          pt-br: "Qual script gera os rankings Top de CWE?"
+          pt-pt: "Que script produz as classificações Top de CWE?"
         answer:
           en: '.x-cmd/cwe_report.py. It joins every CVE row against its CWE ids, then ranks by CVE count and by mean CVSS score (with ≥ 10 samples per CWE). Emits 4 TSVs (all years + since 2024) and 2 markdowns (English + Chinese).'
           cn: .x-cmd/cwe_report.py。把每条 CVE 行跟它的 CWE id 做 join，再按 CVE 数量和平均 CVSS 排序（每个 CWE 至少 10 个样本）。输出 4 份 TSV（全部年份 + since 2024）和 2 份 markdown（英文 + 中文）。
+          es: ".x-cmd/cwe_report.py. Cruza cada fila de CVE con sus id de CWE y después los clasifica por número de CVE y por puntuación CVSS media (con ≥ 10 muestras por CWE). Genera 4 TSV (todos los años + desde 2024) y 2 markdowns (inglés + chino)."
+          ja: ".x-cmd/cwe_report.pyです。すべてのCVE行をそのCWE IDと結合し、CVE件数と平均CVSSスコア（CWEごとのサンプル数が10以上のもの）でランキングします。4つのTSV（全期間 + 2024年以降）と2つのMarkdown（英語版と中国語版）を出力します。"
+          de: ".x-cmd/cwe_report.py. Es verknüpft jede CVE-Zeile mit ihren CWE-IDs und erstellt dann Rankings nach Anzahl der CVEs und nach mittlerem CVSS-Score (mit ≥ 10 Stichproben pro CWE). Es gibt 4 TSVs (alle Jahre + seit 2024) und 2 Markdown-Dateien (Englisch + Chinesisch) aus."
+          ko: ".x-cmd/cwe_report.py입니다. 모든 CVE 행을 해당 CWE ID와 조인한 다음, CVE 건수와 평균 CVSS 점수(CWE당 표본 10개 이상)로 순위를 매깁니다. TSV 4개(전체 연도 + 2024년 이후)와 markdown 2개(영어 + 중국어)를 출력합니다."
+          pl: ".x-cmd/cwe_report.py. Łączy każdy wiersz CVE z jego identyfikatorami CWE, a potem tworzy rankingi według liczby CVE i według średniej oceny CVSS (przy ≥ 10 próbkach na CWE). Generuje 4 pliki TSV (wszystkie lata + od 2024) i 2 pliki markdown (angielski + chiński)."
+          pt-br: ".x-cmd/cwe_report.py. Ele cruza cada linha de CVE com seus ids de CWE e depois faz o ranking por quantidade de CVEs e por pontuação CVSS média (com ≥ 10 amostras por CWE). Gera 4 TSVs (todos os anos + desde 2024) e 2 arquivos markdown (inglês + chinês)."
+          pt-pt: ".x-cmd/cwe_report.py. Cruza cada linha de CVE com os respetivos ids CWE e, em seguida, ordena por número de CVE e por pontuação CVSS média (com ≥ 10 amostras por CWE). Gera 4 TSV (todos os anos + desde 2024) e 2 ficheiros markdown (inglês + chinês)."
         confidence: 9
         reference:
           - docs/2-how-data-is-built.en.md
@@ -31,9 +66,23 @@ id: x-cve-2-how-data-is-built
         question:
           en: What dependencies do the scripts need?
           cn: 这些脚本需要什么依赖？
+          es: "¿Qué dependencias necesitan los scripts?"
+          ja: "スクリプトにはどんな依存関係が必要ですか？"
+          de: "Welche Abhängigkeiten brauchen die Skripte?"
+          ko: "스크립트에는 어떤 의존성이 필요한가요?"
+          pl: "Jakich zależności potrzebują skrypty?"
+          pt-br: "De quais dependências os scripts precisam?"
+          pt-pt: "De que dependências precisam os scripts?"
         answer:
           en: Python 3.8+ stdlib only. No pip install, no virtualenv. tsv.py needs a network clone of CVEProject/cvelistV5; the rest read from data/ locally.
           cn: 只要 Python 3.8+ 标准库。无需 pip install，无需虚拟环境。tsv.py 需要联网克隆 CVEProject/cvelistV5；其余脚本本地从 data/ 读。
+          es: "Solo la biblioteca estándar de Python 3.8+. Sin pip install ni virtualenv. tsv.py necesita un clon por red de CVEProject/cvelistV5; el resto lee de data/ en local."
+          ja: "Python 3.8+の標準ライブラリのみです。pip installもvirtualenvも不要です。tsv.pyにはCVEProject/cvelistV5をネットワーク経由でクローンしたものが必要です。そのほかのスクリプトは、ローカルのdata/から読み込みます。"
+          de: "Nur die Standardbibliothek von Python 3.8+. Kein pip install, kein virtualenv. tsv.py benötigt einen über das Netzwerk geholten Klon von CVEProject/cvelistV5; die übrigen lesen lokal aus data/."
+          ko: "Python 3.8+ 표준 라이브러리만 있으면 됩니다. pip install도 virtualenv도 필요 없습니다. tsv.py는 CVEProject/cvelistV5를 네트워크로 clone해야 하며, 나머지는 로컬의 data/에서 읽습니다."
+          pl: "Tylko biblioteki standardowej Pythona 3.8+. Bez pip install, bez virtualenv. tsv.py wymaga sklonowanego z sieci CVEProject/cvelistV5; pozostałe skrypty czytają lokalnie z data/."
+          pt-br: "Apenas a stdlib do Python 3.8+. Sem pip install, sem virtualenv. tsv.py precisa de um clone do CVEProject/cvelistV5 baixado pela rede; os demais leem localmente de data/."
+          pt-pt: "Apenas a biblioteca padrão do Python 3.8+. Sem pip install nem virtualenv. O tsv.py precisa de um clone, obtido pela rede, de CVEProject/cvelistV5; os restantes leem localmente de data/."
         confidence: 9
         reference:
           - docs/2-how-data-is-built.en.md
@@ -42,9 +91,23 @@ id: x-cve-2-how-data-is-built
         question:
           en: How do I run the pipeline locally?
           cn: 本地怎么跑这个 pipeline？
+          es: "¿Cómo ejecuto el pipeline en local?"
+          ja: "パイプラインをローカルで実行するにはどうすればよいですか？"
+          de: "Wie führe ich die Pipeline lokal aus?"
+          ko: "파이프라인을 로컬에서 어떻게 실행하나요?"
+          pl: "Jak uruchomić pipeline lokalnie?"
+          pt-br: "Como executo o pipeline localmente?"
+          pt-pt: "Como executo o pipeline localmente?"
         answer:
           en: 'git clone https://github.com/CVEProject/cvelistV5 && cd x-cmd/cve && python3 .x-cmd/tsv.py --src ../cvelistV5/cves --out data --rebuild && python3 .x-cmd/cwe.py && python3 .x-cmd/cwe_zh.py && python3 .x-cmd/cwe_report.py && python3 .x-cmd/latest.py && python3 .x-cmd/report.py'
           cn: 'git clone https://github.com/CVEProject/cvelistV5 && cd x-cmd/cve && python3 .x-cmd/tsv.py --src ../cvelistV5/cves --out data --rebuild && python3 .x-cmd/cwe.py && python3 .x-cmd/cwe_zh.py && python3 .x-cmd/cwe_report.py && python3 .x-cmd/latest.py && python3 .x-cmd/report.py'
+          es: "git clone https://github.com/CVEProject/cvelistV5 && cd x-cmd/cve && python3 .x-cmd/tsv.py --src ../cvelistV5/cves --out data --rebuild && python3 .x-cmd/cwe.py && python3 .x-cmd/cwe_zh.py && python3 .x-cmd/cwe_report.py && python3 .x-cmd/latest.py && python3 .x-cmd/report.py"
+          ja: "git clone https://github.com/CVEProject/cvelistV5 && cd x-cmd/cve && python3 .x-cmd/tsv.py --src ../cvelistV5/cves --out data --rebuild && python3 .x-cmd/cwe.py && python3 .x-cmd/cwe_zh.py && python3 .x-cmd/cwe_report.py && python3 .x-cmd/latest.py && python3 .x-cmd/report.py"
+          de: "git clone https://github.com/CVEProject/cvelistV5 && cd x-cmd/cve && python3 .x-cmd/tsv.py --src ../cvelistV5/cves --out data --rebuild && python3 .x-cmd/cwe.py && python3 .x-cmd/cwe_zh.py && python3 .x-cmd/cwe_report.py && python3 .x-cmd/latest.py && python3 .x-cmd/report.py"
+          ko: "git clone https://github.com/CVEProject/cvelistV5 && cd x-cmd/cve && python3 .x-cmd/tsv.py --src ../cvelistV5/cves --out data --rebuild && python3 .x-cmd/cwe.py && python3 .x-cmd/cwe_zh.py && python3 .x-cmd/cwe_report.py && python3 .x-cmd/latest.py && python3 .x-cmd/report.py"
+          pl: "git clone https://github.com/CVEProject/cvelistV5 && cd x-cmd/cve && python3 .x-cmd/tsv.py --src ../cvelistV5/cves --out data --rebuild && python3 .x-cmd/cwe.py && python3 .x-cmd/cwe_zh.py && python3 .x-cmd/cwe_report.py && python3 .x-cmd/latest.py && python3 .x-cmd/report.py"
+          pt-br: "git clone https://github.com/CVEProject/cvelistV5 && cd x-cmd/cve && python3 .x-cmd/tsv.py --src ../cvelistV5/cves --out data --rebuild && python3 .x-cmd/cwe.py && python3 .x-cmd/cwe_zh.py && python3 .x-cmd/cwe_report.py && python3 .x-cmd/latest.py && python3 .x-cmd/report.py"
+          pt-pt: "git clone https://github.com/CVEProject/cvelistV5 && cd x-cmd/cve && python3 .x-cmd/tsv.py --src ../cvelistV5/cves --out data --rebuild && python3 .x-cmd/cwe.py && python3 .x-cmd/cwe_zh.py && python3 .x-cmd/cwe_report.py && python3 .x-cmd/latest.py && python3 .x-cmd/report.py"
         confidence: 9
         reference:
           - docs/2-how-data-is-built.en.md
@@ -52,14 +115,35 @@ id: x-cve-2-how-data-is-built
   - name:
       en: ci
       cn: CI
+      es: "ci"
+      ja: "ci"
+      de: "CI"
+      ko: "ci"
+      pl: "ci"
+      pt-br: "ci"
+      pt-pt: "ci"
     qa:
       - id: schedule
         question:
           en: How often does CI run?
           cn: CI 多久跑一次？
+          es: "¿Con qué frecuencia se ejecuta el CI?"
+          ja: "CIはどのくらいの頻度で実行されますか？"
+          de: "Wie oft läuft die CI?"
+          ko: "CI는 얼마나 자주 실행되나요?"
+          pl: "Jak często uruchamia się CI?"
+          pt-br: "Com que frequência o CI é executado?"
+          pt-pt: "Com que frequência é executada a CI?"
         answer:
           en: Every 4 hours at `37 */4 * * *` UTC, plus on every push to main. Worst-case latency for a new CVE: 4 hours.
           cn: 每 4 小时（`37 */4 * * *` UTC），加上每次 push 到 main。新 CVE 最坏延迟：4 小时。
+          es: "Cada 4 horas según `37 */4 * * *` UTC, además de en cada push a main. Latencia en el peor caso para un CVE nuevo: 4 horas."
+          ja: "UTC の `37 */4 * * *` で4時間ごとに実行されるほか、main への push のたびにも実行されます。新しい CVE が反映されるまでの遅延は、最悪で4時間です。"
+          de: "Alle 4 Stunden um `37 */4 * * *` UTC, zusätzlich bei jedem Push auf main. Maximale Latenz für eine neue CVE: 4 Stunden."
+          ko: "UTC 기준 `37 */4 * * *`에 따라 4시간마다 실행되며, main에 push할 때마다 추가로 실행됩니다. 새 CVE의 최악 지연 시간은 4시간입니다."
+          pl: "Co 4 godziny według `37 */4 * * *` UTC, a do tego przy każdym pushu do main. Opóźnienie dla nowego CVE w najgorszym przypadku: 4 godziny."
+          pt-br: "A cada 4 horas em `37 */4 * * *` UTC, além de a cada push na main. Latência no pior caso para um novo CVE: 4 horas."
+          pt-pt: "A cada 4 horas em `37 */4 * * *` UTC, além de cada push para main. Latência no pior caso para um novo CVE: 4 horas."
         confidence: 9
         reference:
           - docs/2-how-data-is-built.en.md
@@ -68,9 +152,23 @@ id: x-cve-2-how-data-is-built
         question:
           en: What happens if there's no upstream change?
           cn: 没有上游变更时怎么跑？
+          es: "¿Qué pasa si no hay cambios en el origen?"
+          ja: "アップストリームに変更がない場合はどうなりますか？"
+          de: "Was passiert, wenn es upstream keine Änderung gibt?"
+          ko: "업스트림에 변경이 없으면 어떻게 됩니까?"
+          pl: "Co się dzieje, jeśli w źródle nic się nie zmieniło?"
+          pt-br: "O que acontece se não houver mudança no upstream?"
+          pt-pt: "O que acontece se não houver alterações a montante?"
         answer:
           en: 'tsv.py --rebuild runs and re-emits identical TSVs. release.yml detects byte-equality against the previous release and skips every upload step. Consumer-cached sha256s stay valid.'
           cn: 'tsv.py --rebuild 照常跑，输出和上次一致的 TSV。release.yml 用 cmp 对比 prev release asset，相同就跳过所有上传步骤。消费者缓存的 sha256 保持有效。'
+          es: "tsv.py --rebuild se ejecuta y vuelve a generar TSV idénticos. release.yml detecta que son iguales byte a byte a los de la release anterior y se salta todos los pasos de subida. Los sha256 que los consumidores tengan en caché siguen siendo válidos."
+          ja: "tsv.py --rebuild が実行され、同一の TSV が再出力されます。release.yml は前回のリリースとバイト単位で一致することを検出し、すべてのアップロード手順をスキップします。利用側でキャッシュしている sha256 はそのまま有効です。"
+          de: "tsv.py --rebuild läuft und erzeugt identische TSVs erneut. release.yml erkennt die Bytegleichheit mit dem vorherigen Release und überspringt sämtliche Upload-Schritte. Bei Konsumenten gecachte sha256-Werte bleiben gültig."
+          ko: "tsv.py --rebuild가 실행되어 동일한 TSV를 다시 생성합니다. release.yml은 이전 릴리스와 바이트 단위로 같은지 확인하고 모든 업로드 단계를 건너뜁니다. 사용자가 캐시해 둔 sha256은 계속 유효합니다."
+          pl: "tsv.py --rebuild uruchamia się i ponownie generuje identyczne pliki TSV. release.yml wykrywa, że są co do bajta takie same jak w poprzednim wydaniu, i pomija wszystkie kroki wysyłania. Sumy sha256 zapisane w cache u odbiorców pozostają ważne."
+          pt-br: "O tsv.py --rebuild roda e gera novamente TSVs idênticos. O release.yml detecta que são iguais byte a byte à release anterior e pula todas as etapas de upload. Os sha256 em cache nos consumidores continuam válidos."
+          pt-pt: "O tsv.py --rebuild é executado e volta a gerar TSV idênticos. O release.yml deteta a igualdade byte a byte com a release anterior e ignora todos os passos de carregamento. Os sha256 em cache nos consumidores continuam válidos."
         confidence: 9
         reference:
           - docs/2-how-data-is-built.en.md
@@ -79,9 +177,23 @@ id: x-cve-2-how-data-is-built
         question:
           en: Can I trigger CI manually?
           cn: 我能手动触发 CI 吗？
+          es: "¿Puedo lanzar la CI manualmente?"
+          ja: "CI は手動でトリガーできますか？"
+          de: "Kann ich CI manuell auslösen?"
+          ko: "CI를 수동으로 실행할 수 있습니까?"
+          pl: "Czy mogę uruchomić CI ręcznie?"
+          pt-br: "Posso disparar o CI manualmente?"
+          pt-pt: "Posso acionar a CI manualmente?"
         answer:
           en: Yes — GitHub Actions → release-xz → Run workflow. Useful for forcing a re-fetch after an upstream CVEProject push that wasn't auto-triggered.
           cn: 可以——GitHub Actions → release-xz → Run workflow。cveProject 推送后没自动触发时，手动跑一次很有用。
+          es: "Sí: GitHub Actions → release-xz → Run workflow. Es útil para forzar una nueva descarga tras un push al CVEProject de origen que no haya disparado el proceso automáticamente."
+          ja: "はい。GitHub Actions → release-xz → Run workflow で実行できます。アップストリームの CVEProject への push が自動トリガーされなかった場合に、再取得を強制するのに便利です。"
+          de: "Ja — GitHub Actions → release-xz → Run workflow. Nützlich, um nach einem Upstream-Push von CVEProject, der nichts automatisch ausgelöst hat, ein erneutes Abrufen zu erzwingen."
+          ko: "가능합니다. GitHub Actions → release-xz → Run workflow를 선택하십시오. 업스트림 CVEProject에 push가 있었는데 자동으로 트리거되지 않은 경우, 다시 가져오도록 강제할 때 유용합니다."
+          pl: "Tak: GitHub Actions → release-xz → Run workflow. Przydaje się, żeby wymusić ponowne pobranie danych po pushu do CVEProject, który nie wywołał automatycznego uruchomienia."
+          pt-br: "Sim — GitHub Actions → release-xz → Run workflow. Útil para forçar uma nova busca depois de um push no CVEProject upstream que não tenha disparado o workflow automaticamente."
+          pt-pt: "Sim — GitHub Actions → release-xz → Run workflow. É útil para forçar uma nova obtenção dos dados após um push a montante do CVEProject que não tenha sido acionado automaticamente."
         confidence: 9
         reference:
           - docs/2-how-data-is-built.en.md
