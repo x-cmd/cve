@@ -4,14 +4,35 @@ id: x-cve-6-using-the-data
   - name:
       en: paths
       cn: 路径
+      es: "rutas"
+      ja: "利用経路"
+      de: "Wege"
+      ko: "경로"
+      pl: "ścieżki"
+      pt-br: "caminhos"
+      pt-pt: "vias"
     qa:
       - id: which-path
         question:
           en: Should I use raw TSV, x cve, or Python?
           cn: 我应该用原始 TSV、x cve 还是 Python？
+          es: "¿Debo usar el TSV en bruto, x cve o Python?"
+          ja: "生の TSV、x cve、Python のどれを使うべきですか？"
+          de: "Soll ich die rohen TSV-Dateien, x cve oder Python verwenden?"
+          ko: "원본 TSV, x cve, Python 중 무엇을 사용해야 합니까?"
+          pl: "Czego użyć: surowego TSV, x cve czy Pythona?"
+          pt-br: "Devo usar o TSV bruto, o x cve ou Python?"
+          pt-pt: "Devo usar o TSV em bruto, o x cve ou Python?"
         answer:
           en: 'One record / browsing / Shodan enrichment → `x cve`. Bulk analytics, joins into Python/R/DuckDB → raw TSV (`curl` then DuckDB / pandas / polars). All three read the SAME per-year TSVs.'
           cn: 单条查 / 浏览 / Shodan 增强 → `x cve`。批量分析、Python/R/DuckDB join → 原始 TSV（curl 后用 DuckDB / pandas / polars）。三种方式读的是**同一份** per-year TSV。
+          es: "Un registro / exploración / enriquecimiento de Shodan → `x cve`. Analítica masiva, joins en Python/R/DuckDB → TSV en bruto (`curl` y luego DuckDB / pandas / polars). Las tres vías leen los MISMOS TSV anuales."
+          ja: "1 件だけの参照、ブラウジング、Shodan のエンリッチメントには `x cve` を使います。一括分析や Python/R/DuckDB への結合には、生の TSV（`curl` で取得してから DuckDB / pandas / polars で処理）を使います。3 つとも、年ごとに分かれた同じ TSV を読み込みます。"
+          de: "Einzelner Datensatz / Stöbern / Shodan-Anreicherung → `x cve`. Massenanalysen, Joins in Python/R/DuckDB → rohe TSV-Dateien (erst `curl`, dann DuckDB / pandas / polars). Alle drei lesen DIESELBEN jahresweisen TSV-Dateien."
+          ko: "단일 레코드 조회 / 탐색 / Shodan 정보 보강 → `x cve`. 대량 분석, Python/R/DuckDB로의 조인 → 원본 TSV(`curl` 후 DuckDB / pandas / polars). 세 방법 모두 동일한 연도별 TSV를 읽습니다."
+          pl: "Pojedynczy rekord / przeglądanie / wzbogacanie danych z Shodana → `x cve`. Masowa analityka, łączenie z danymi w Pythonie/R/DuckDB → surowe TSV (`curl`, a potem DuckDB / pandas / polars). Wszystkie trzy czytają TE SAME roczne pliki TSV."
+          pt-br: "Um único registro / navegação / enriquecimento de dados do Shodan → `x cve`. Análises em massa, joins em Python/R/DuckDB → TSV bruto (`curl` e depois DuckDB / pandas / polars). Os três leem os MESMOS TSVs anuais."
+          pt-pt: "Um único registo / navegação / enriquecimento de dados do Shodan → `x cve`. Análises em massa, joins em Python/R/DuckDB → TSV em bruto (`curl` e depois DuckDB / pandas / polars). Os três leem os MESMOS TSV por ano."
         confidence: 9
         reference:
           - docs/6-using-the-data.en.md
@@ -20,9 +41,23 @@ id: x-cve-6-using-the-data
         question:
           en: I can't install x-cmd. What's the next best option?
           cn: 我装不了 x-cmd。次优方案是什么？
+          es: "No puedo instalar x-cmd. ¿Cuál es la siguiente mejor opción?"
+          ja: "x-cmd をインストールできません。次善の方法は何ですか？"
+          de: "Ich kann x-cmd nicht installieren. Was ist die nächstbeste Option?"
+          ko: "x-cmd를 설치할 수 없습니다. 차선책은 무엇입니까?"
+          pl: "Nie mogę zainstalować x-cmd. Jaka jest następna najlepsza opcja?"
+          pt-br: "Não posso instalar o x-cmd. Qual é a segunda melhor opção?"
+          pt-pt: "Não consigo instalar o x-cmd. Qual é a melhor alternativa?"
         answer:
           en: Raw TSV via curl. The data is plain text on GitHub release assets — no SDK, no API key, no runtime. DuckDB even reads xz-compressed assets directly over HTTP.
           cn: 用 curl 拿原始 TSV。数据就是 GitHub release 上的纯文本——无需 SDK、无需 API key、无需运行时。DuckDB 甚至能直接通过 HTTP 读 xz 压缩的 asset。
+          es: "El TSV en bruto con curl. Los datos son texto plano en los assets de las releases de GitHub: sin SDK, sin API key, sin runtime. DuckDB incluso lee assets comprimidos con xz directamente por HTTP."
+          ja: "curl で生の TSV を取得する方法です。データは GitHub のリリースアセットにあるプレーンテキストで、SDK も API key もランタイムも不要です。DuckDB なら、xz 圧縮されたアセットを HTTP 経由で直接読み込むこともできます。"
+          de: "Die rohen TSV-Dateien per curl. Die Daten sind reiner Text in GitHub-Release-Assets – kein SDK, kein API-Key, keine Laufzeitumgebung. DuckDB liest xz-komprimierte Assets sogar direkt über HTTP."
+          ko: "curl로 원본 TSV를 받으면 됩니다. 데이터는 GitHub 릴리스 asset에 있는 일반 텍스트이므로 SDK, API key, 런타임이 필요 없습니다. DuckDB는 xz로 압축된 asset도 HTTP를 통해 직접 읽습니다."
+          pl: "Surowe TSV przez curl. Dane to zwykły tekst w zasobach wydań na GitHubie — bez SDK, bez klucza API, bez środowiska uruchomieniowego. DuckDB potrafi nawet czytać zasoby skompresowane xz bezpośrednio przez HTTP."
+          pt-br: "O TSV bruto via curl. Os dados são texto puro nos assets de release do GitHub: sem SDK, sem API key, sem runtime. O DuckDB até lê assets compactados com xz diretamente via HTTP."
+          pt-pt: "O TSV em bruto através de curl. Os dados são texto simples nos ficheiros anexos às releases do GitHub — sem SDK, sem chave de API, sem runtime. O DuckDB até lê ficheiros comprimidos com xz diretamente por HTTP."
         confidence: 9
         reference:
           - docs/6-using-the-data.en.md
@@ -30,14 +65,35 @@ id: x-cve-6-using-the-data
   - name:
       en: queries
       cn: 查询
+      es: "consultas"
+      ja: "クエリ"
+      de: "Abfragen"
+      ko: "쿼리"
+      pl: "zapytania"
+      pt-br: "consultas"
+      pt-pt: "consultas"
     qa:
       - id: cwe-regex
         question:
           en: How do I match CWE-79 exactly (not 179, 779, 789)?
           cn: 怎么精确匹配 CWE-79（而不是 179、779、789）？
+          es: "¿Cómo busco exactamente CWE-79 (y no 179, 779 o 789)?"
+          ja: "CWE-79 だけに完全一致させる（179、779、789 を除く）にはどうすればよいですか？"
+          de: "Wie finde ich exakt CWE-79 (nicht 179, 779, 789)?"
+          ko: "CWE-79를 (179, 779, 789는 제외하고) 정확히 일치시키려면 어떻게 합니까?"
+          pl: "Jak dopasować dokładnie CWE-79 (a nie 179, 779, 789)?"
+          pt-br: "Como faço para buscar exatamente o CWE-79 (e não 179, 779, 789)?"
+          pt-pt: "Como faço a correspondência exata com o CWE-79 (e não com 179, 779, 789)?"
         answer:
           en: 'Match the whole ; -bounded field: `$8 ~ /(^|;)79(;|$)/`. Bare `== 79` will match `179` and `779` because they contain `79` as a substring.'
           cn: 匹配完整的分号定界字段：`$8 ~ /(^|;)79(;|$)/`。直接 `== 79` 会匹配到 179、779 等含 79 子串的 id。
+          es: "Haz coincidir el campo completo delimitado por ;: `$8 ~ /(^|;)79(;|$)/`. Un simple `== 79` coincidirá con `179` y `779` porque contienen `79` como subcadena."
+          ja: "; で区切られたフィールド全体に一致させます：`$8 ~ /(^|;)79(;|$)/`。単なる `== 79` では、`179` や `779` も `79` を部分文字列として含むため、一致してしまいます。"
+          de: "Matchen Sie das gesamte durch ; begrenzte Feld: `$8 ~ /(^|;)79(;|$)/`. Ein bloßes `== 79` trifft auch `179` und `779`, weil sie `79` als Teilzeichenfolge enthalten."
+          ko: "; 로 구분된 필드 전체를 일치시키면 됩니다: `$8 ~ /(^|;)79(;|$)/`. 단순히 `== 79`를 사용하면 `179`와 `779`도 `79`를 부분 문자열로 포함하므로 일치합니다."
+          pl: "Dopasuj całe pole ograniczone znakami ;: `$8 ~ /(^|;)79(;|$)/`. Samo `== 79` dopasuje `179` i `779`, bo zawierają `79` jako podciąg."
+          pt-br: "Faça a correspondência com o campo inteiro, delimitado por ; : `$8 ~ /(^|;)79(;|$)/`. Um simples `== 79` corresponde a `179` e `779`, porque eles contêm `79` como substring."
+          pt-pt: "Faz a correspondência com o campo inteiro delimitado por ;: `$8 ~ /(^|;)79(;|$)/`. Um simples `== 79` vai apanhar `179` e `779` porque contêm `79` como subcadeia."
         confidence: 9
         reference:
           - docs/6-using-the-data.en.md
@@ -46,9 +102,23 @@ id: x-cve-6-using-the-data
         question:
           en: How do I query multiple years in one shot?
           cn: 怎么一次查多年？
+          es: "¿Cómo consulto varios años de una sola vez?"
+          ja: "複数年をまとめて 1 回で検索するにはどうすればよいですか？"
+          de: "Wie frage ich mehrere Jahre auf einmal ab?"
+          ko: "여러 연도를 한 번에 조회하려면 어떻게 합니까?"
+          pl: "Jak odpytać kilka lat za jednym razem?"
+          pt-br: "Como consulto vários anos de uma só vez?"
+          pt-pt: "Como consulto vários anos de uma só vez?"
         answer:
           en: 'Shell: pipe multiple xz outputs together — `xz -dc cve-2024.tsv cve-2025.tsv cve-2026.tsv | awk ...`. DuckDB: `union_all_by_name` over per-year read_csv calls. pandas: glob `cve-*.tsv`, concat.'
           cn: Shell: 多个 xz 输出拼接——`xz -dc cve-2024.tsv cve-2025.tsv cve-2026.tsv | awk ...`。DuckDB: 多次 read_csv 用 `union_all_by_name`。pandas: glob `cve-*.tsv`，concat。
+          es: "Shell: encadena varias salidas de xz con una tubería: `xz -dc cve-2024.tsv cve-2025.tsv cve-2026.tsv | awk ...`. DuckDB: `union_all_by_name` sobre llamadas read_csv por año. pandas: usa un glob `cve-*.tsv` y concatena."
+          ja: "シェルでは、複数の xz の出力をまとめてパイプに流します（`xz -dc cve-2024.tsv cve-2025.tsv cve-2026.tsv | awk ...`）。DuckDB では、年ごとの read_csv 呼び出しを `union_all_by_name` で結合します。pandas では、`cve-*.tsv` を glob で列挙して concat します。"
+          de: "Shell: die Ausgaben mehrerer xz-Dateien gemeinsam durch eine Pipe leiten – `xz -dc cve-2024.tsv cve-2025.tsv cve-2026.tsv | awk ...`. DuckDB: `union_all_by_name` über die read_csv-Aufrufe je Jahr. pandas: `cve-*.tsv` per glob einsammeln und mit concat verketten."
+          ko: "Shell: 여러 xz 출력을 함께 pipe로 연결합니다 — `xz -dc cve-2024.tsv cve-2025.tsv cve-2026.tsv | awk ...`. DuckDB: 연도별 read_csv 호출에 `union_all_by_name`을 사용합니다. pandas: `cve-*.tsv`를 glob으로 찾아 concat합니다."
+          pl: "Powłoka: przekaż razem przez potok wyjście xz dla kilku plików — `xz -dc cve-2024.tsv cve-2025.tsv cve-2026.tsv | awk ...`. DuckDB: `union_all_by_name` na wywołaniach read_csv dla poszczególnych lat. pandas: glob `cve-*.tsv`, a potem concat."
+          pt-br: "Shell: junte várias saídas do xz no mesmo pipe: `xz -dc cve-2024.tsv cve-2025.tsv cve-2026.tsv | awk ...`. DuckDB: `union_all_by_name` sobre as chamadas read_csv de cada ano. pandas: use glob em `cve-*.tsv` e concat."
+          pt-pt: "Shell: encadeia várias saídas do xz — `xz -dc cve-2024.tsv cve-2025.tsv cve-2026.tsv | awk ...`. DuckDB: `union_all_by_name` sobre as chamadas read_csv de cada ano. pandas: usa o glob `cve-*.tsv` e depois concat."
         confidence: 9
         reference:
           - docs/6-using-the-data.en.md
@@ -57,9 +127,23 @@ id: x-cve-6-using-the-data
         question:
           en: How many columns in each row?
           cn: 每行多少列？
+          es: "¿Cuántas columnas tiene cada fila?"
+          ja: "各行の列数はいくつですか？"
+          de: "Wie viele Spalten hat jede Zeile?"
+          ko: "각 행에는 열이 몇 개입니까?"
+          pl: "Ile kolumn ma każdy wiersz?"
+          pt-br: "Quantas colunas há em cada linha?"
+          pt-pt: "Quantas colunas tem cada linha?"
         answer:
           en: Always 9 — cve, year, no, vp, ghsa, score, patched, cwe, desc. Missing fields are empty (no NaN, no null literal). See the schema reference.
           cn: 始终 9 列——cve、year、no、vp、ghsa、score、patched、cwe、desc。缺失字段为空（不是 NaN、不是 null 字面量）。见 schema 参考。
+          es: "Siempre 9: cve, year, no, vp, ghsa, score, patched, cwe, desc. Los campos que faltan quedan vacíos (sin NaN ni literal null). Consulta la referencia del esquema."
+          ja: "常に 9 列です：cve、year、no、vp、ghsa、score、patched、cwe、desc。値のないフィールドは空になります（NaN も null リテラルもありません）。詳しくはスキーマリファレンスを参照してください。"
+          de: "Immer 9 – cve, year, no, vp, ghsa, score, patched, cwe, desc. Fehlende Felder sind leer (kein NaN, kein null-Literal). Siehe die Schema-Referenz."
+          ko: "항상 9개입니다 — cve, year, no, vp, ghsa, score, patched, cwe, desc. 누락된 필드는 빈 값입니다(NaN이나 null 리터럴 없음). 스키마 레퍼런스를 참조하십시오."
+          pl: "Zawsze 9 — cve, year, no, vp, ghsa, score, patched, cwe, desc. Brakujące pola są puste (bez NaN i bez literału null). Zobacz opis schematu."
+          pt-br: "Sempre 9: cve, year, no, vp, ghsa, score, patched, cwe, desc. Campos ausentes ficam vazios (sem NaN, sem literal null). Consulte a referência do schema."
+          pt-pt: "Sempre 9 — cve, year, no, vp, ghsa, score, patched, cwe, desc. Os campos em falta ficam vazios (sem NaN nem literal null). Consulta a referência do esquema."
         confidence: 9
         reference:
           - docs/3-latest-cves-explained.en.md
@@ -67,14 +151,35 @@ id: x-cve-6-using-the-data
   - name:
       en: integration
       cn: 集成
+      es: "integración"
+      ja: "連携"
+      de: "Integration"
+      ko: "통합"
+      pl: "integracja"
+      pt-br: "integração"
+      pt-pt: "integração"
     qa:
       - id: duckdb-vs-pandas
         question:
           en: DuckDB or pandas?
           cn: DuckDB 还是 pandas？
+          es: "¿DuckDB o pandas?"
+          ja: "DuckDB と pandas のどちらを使うべきですか？"
+          de: "DuckDB oder pandas?"
+          ko: "DuckDB와 pandas 중 무엇이 좋습니까?"
+          pl: "DuckDB czy pandas?"
+          pt-br: "DuckDB ou pandas?"
+          pt-pt: "DuckDB ou pandas?"
         answer:
           en: DuckDB for ad-hoc SQL on the full set (~2-3 s cold, <100 ms warm). pandas for joining into your existing DataFrame pipeline. polars for larger-than-memory datasets.
           cn: DuckDB 适合对全集跑临时 SQL（冷启动 2-3 秒，热数据 <100 毫秒）。pandas 适合 join 进现有 DataFrame pipeline。polars 适合超出内存的大数据集。
+          es: "DuckDB para SQL ad hoc sobre el conjunto completo (~2-3 s en frío, <100 ms en caliente). pandas para hacer joins dentro de tu pipeline de DataFrame existente. polars para conjuntos de datos que no caben en memoria."
+          ja: "全件に対するアドホックな SQL には DuckDB が向いています（コールド時で約 2〜3 秒、ウォーム時は 100 ms 未満）。既存の DataFrame パイプラインに結合するなら pandas、メモリに収まらないデータセットには polars を使います。"
+          de: "DuckDB für Ad-hoc-SQL auf dem gesamten Datenbestand (ca. 2–3 s kalt, <100 ms warm). pandas, um die Daten per Join in Ihre bestehende DataFrame-Pipeline einzubinden. polars für Datensätze, die größer als der Arbeitsspeicher sind."
+          ko: "전체 데이터셋에 대한 ad-hoc SQL에는 DuckDB(cold 상태 약 2-3 s, warm 상태 <100 ms)가 적합합니다. 기존 DataFrame 파이프라인에 조인하려면 pandas를, 메모리보다 큰 데이터셋에는 polars를 사용하십시오."
+          pl: "DuckDB do doraźnych zapytań SQL na pełnym zbiorze (~2-3 s na zimno, <100 ms na ciepło). pandas do łączenia z istniejącym potokiem opartym na DataFrame. polars do zbiorów większych niż pamięć."
+          pt-br: "DuckDB para SQL ad hoc no conjunto completo (~2-3 s a frio, <100 ms com cache quente). pandas para fazer joins no seu pipeline de DataFrames já existente. polars para datasets maiores que a memória."
+          pt-pt: "DuckDB para SQL ad hoc sobre o conjunto completo (~2-3 s a frio, <100 ms a quente). pandas para fazer join no teu pipeline de DataFrame existente. polars para conjuntos de dados maiores do que a memória."
         confidence: 9
         reference:
           - docs/6-using-the-data.en.md
@@ -83,9 +188,23 @@ id: x-cve-6-using-the-data
         question:
           en: Why do some CVE ids have 5-digit sequence numbers?
           cn: 为什么有些 CVE id 是 5 位序号？
+          es: "¿Por qué algunos id de CVE tienen números de secuencia de 5 dígitos?"
+          ja: "一部の CVE ID の連番が 5 桁なのはなぜですか？"
+          de: "Warum haben manche CVE-IDs 5-stellige Sequenznummern?"
+          ko: "일부 CVE id의 일련번호가 5자리인 이유는 무엇입니까?"
+          pl: "Dlaczego niektóre id CVE mają 5-cyfrowe numery sekwencyjne?"
+          pt-br: "Por que alguns ids de CVE têm números sequenciais de 5 dígitos?"
+          pt-pt: "Porque é que alguns ids CVE têm números de sequência com 5 dígitos?"
         answer:
           en: MITRE began issuing 5-digit CVE sequence ids (NNNN >= 10000) around 2025. Sort by integer value, not lexicographic — see issue #3. `x cve | head` now correctly surfaces 5-digit ids.
           cn: MITRE 从 2025 年左右开始发 5 位序号的 CVE id（NNNN >= 10000）。按整数值排序，不要字典序——见 issue #3。`x cve | head` 现在能正确显示 5 位 id。
+          es: "MITRE empezó a emitir id de secuencia de CVE de 5 dígitos (NNNN >= 10000) alrededor de 2025. Ordena por valor entero, no lexicográficamente; consulta la issue #3. `x cve | head` ahora muestra correctamente los id de 5 dígitos."
+          ja: "MITRE は 2025 年頃から 5 桁の CVE 連番 ID（NNNN >= 10000）の発行を始めました。辞書順ではなく整数値でソートしてください（issue #3 を参照）。現在は `x cve | head` で 5 桁の ID が正しく表示されます。"
+          de: "MITRE begann um 2025, 5-stellige CVE-Sequenz-IDs (NNNN >= 10000) zu vergeben. Sortieren Sie nach dem Ganzzahlwert, nicht lexikografisch – siehe Issue #3. `x cve | head` zeigt 5-stellige IDs jetzt korrekt an."
+          ko: "MITRE는 2025년 무렵부터 5자리 CVE 일련 id(NNNN >= 10000)를 발급하기 시작했습니다. 사전순이 아니라 정수값으로 정렬하십시오 — issue #3을 참조하십시오. 이제 `x cve | head`는 5자리 id를 올바르게 표시합니다."
+          pl: "MITRE zaczął nadawać 5-cyfrowe numery sekwencyjne w id CVE (NNNN >= 10000) około 2025 roku. Sortuj według wartości liczbowej, nie leksykograficznie — zobacz issue #3. `x cve | head` teraz poprawnie pokazuje 5-cyfrowe id."
+          pt-br: "A MITRE começou a emitir ids de CVE com sequência de 5 dígitos (NNNN >= 10000) por volta de 2025. Ordene pelo valor inteiro, não em ordem lexicográfica (veja a issue #3). Agora o `x cve | head` mostra corretamente os ids de 5 dígitos."
+          pt-pt: "A MITRE começou a emitir ids de sequência CVE com 5 dígitos (NNNN >= 10000) por volta de 2025. Ordena pelo valor inteiro, não lexicograficamente — vê a issue #3. O `x cve | head` mostra agora corretamente os ids com 5 dígitos."
         confidence: 9
         reference:
           - docs/3-latest-cves-explained.en.md

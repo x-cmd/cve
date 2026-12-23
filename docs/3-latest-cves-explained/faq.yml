@@ -4,14 +4,35 @@ id: x-cve-3-latest-cves-explained
   - name:
       en: columns
       cn: 字段
+      es: "columnas"
+      ja: "列"
+      de: "Spalten"
+      ko: "열"
+      pl: "kolumny"
+      pt-br: "colunas"
+      pt-pt: "colunas"
     qa:
       - id: cve-col
         question:
           en: What does the CVE column mean?
           cn: CVE 列是什么意思？
+          es: "¿Qué significa la columna CVE?"
+          ja: "CVE 列は何を表しますか？"
+          de: "Was bedeutet die Spalte CVE?"
+          ko: "CVE 열은 무엇을 의미합니까?"
+          pl: "Co oznacza kolumna CVE?"
+          pt-br: "O que significa a coluna CVE?"
+          pt-pt: "O que significa a coluna CVE?"
         answer:
           en: The full CVE id, e.g. CVE-2026-90616. Click it to go to the NVD detail page for that record (affected versions, references, timeline, ADP containers).
           cn: 完整 CVE id，例如 CVE-2026-90616。点它跳到该记录的 NVD 详情页（影响版本、参考、时间线、ADP 容器）。
+          es: "El identificador CVE completo, p. ej., CVE-2026-90616. Haz clic en él para ir a la página de detalle de ese registro en NVD (versiones afectadas, referencias, cronología, contenedores ADP)."
+          ja: "CVE-2026-90616 のような完全な CVE ID です。クリックすると、そのレコードの NVD 詳細ページ（影響を受けるバージョン、参考情報、タイムライン、ADP コンテナ）に移動します。"
+          de: "Die vollständige CVE-ID, z. B. CVE-2026-90616. Ein Klick darauf führt zur NVD-Detailseite des Eintrags (betroffene Versionen, Referenzen, Zeitverlauf, ADP-Container)."
+          ko: "CVE-2026-90616과 같은 전체 CVE id입니다. 클릭하면 해당 레코드의 NVD 상세 페이지(영향받는 버전, 참조, 타임라인, ADP 컨테이너)로 이동합니다."
+          pl: "Pełny identyfikator CVE, np. CVE-2026-90616. Kliknij go, aby przejść do strony szczegółów tego rekordu w NVD (podatne wersje, odnośniki, oś czasu, kontenery ADP)."
+          pt-br: "O ID completo do CVE, por exemplo, CVE-2026-90616. Clique nele para ir à página de detalhes desse registro no NVD (versões afetadas, referências, linha do tempo, contêineres ADP)."
+          pt-pt: "O identificador CVE completo, p. ex. CVE-2026-90616. Clica nele para abrires a página de detalhe da NVD desse registo (versões afetadas, referências, cronologia, contentores ADP)."
         confidence: 9
         reference:
           - docs/3-latest-cves-explained.en.md
@@ -20,9 +41,23 @@ id: x-cve-3-latest-cves-explained
         question:
           en: What does the Score column mean?
           cn: Score 列是什么意思？
+          es: "¿Qué significa la columna Score?"
+          ja: "Score 列は何を表しますか？"
+          de: "Was bedeutet die Spalte Score?"
+          ko: "Score 열은 무엇을 의미합니까?"
+          pl: "Co oznacza kolumna Score?"
+          pt-br: "O que significa a coluna Score?"
+          pt-pt: "O que significa a coluna Score?"
         answer:
           en: Highest CVSS base score across v4.0 → v3.1 → v3.0 → v2.0. Range 0-10. 9+ critical, 7-8.9 high, 4-6.9 medium, 0.1-3.9 low. Blank = no score published (not "low severity").
           cn: v4.0 → v3.1 → v3.0 → v2.0 中最高的 CVSS 基础分。范围 0-10。9+ 严重、7-8.9 高、4-6.9 中、0.1-3.9 低。空白 = 没发布分数（不是「严重度低」）。
+          es: "La puntuación base CVSS más alta entre v4.0 → v3.1 → v3.0 → v2.0. Rango 0-10. 9+ crítica, 7-8.9 alta, 4-6.9 media, 0.1-3.9 baja. En blanco = no hay puntuación publicada (no significa «gravedad baja»)."
+          ja: "v4.0 → v3.1 → v3.0 → v2.0 の中で最も高い CVSS 基本値です。範囲は 0-10 で、9+ が緊急、7-8.9 が重要、4-6.9 が警告、0.1-3.9 が注意です。空欄はスコアが公開されていないことを示します（「深刻度が低い」という意味ではありません）。"
+          de: "Der höchste CVSS Base Score aus v4.0 → v3.1 → v3.0 → v2.0. Wertebereich 0-10. 9+ kritisch, 7-8,9 hoch, 4-6,9 mittel, 0,1-3,9 niedrig. Leer = kein Score veröffentlicht (nicht „geringer Schweregrad“)."
+          ko: "v4.0 → v3.1 → v3.0 → v2.0에 걸친 가장 높은 CVSS 기본 점수입니다. 범위는 0-10입니다. 9+는 심각, 7-8.9는 높음, 4-6.9는 중간, 0.1-3.9는 낮음입니다. 빈칸은 공개된 점수가 없다는 뜻입니다(\"낮은 심각도\"가 아닙니다)."
+          pl: "Najwyższa bazowa ocena CVSS spośród v4.0 → v3.1 → v3.0 → v2.0. Zakres 0-10. 9+ krytyczna, 7-8.9 wysoka, 4-6.9 średnia, 0.1-3.9 niska. Puste pole = nie opublikowano oceny (a nie „niska istotność”)."
+          pt-br: "A maior pontuação base CVSS entre v4.0 → v3.1 → v3.0 → v2.0. Intervalo de 0-10. 9+ crítica, 7-8.9 alta, 4-6.9 média, 0.1-3.9 baixa. Em branco = nenhuma pontuação publicada (não é \"severidade baixa\")."
+          pt-pt: "A pontuação base CVSS mais alta entre v4.0 → v3.1 → v3.0 → v2.0. Intervalo 0-10. 9+ crítica, 7-8.9 alta, 4-6.9 média, 0.1-3.9 baixa. Vazio = nenhuma pontuação publicada (não significa «gravidade baixa»)."
         confidence: 9
         reference:
           - docs/3-latest-cves-explained.en.md
@@ -31,6 +66,13 @@ id: x-cve-3-latest-cves-explained
         question:
           en: Why is the score blank for some CVEs?
           cn: 为什么有些 CVE 的 score 是空的？
+          es: "¿Por qué algunos CVE no tienen puntuación?"
+          ja: "一部の CVE でスコアが空欄なのはなぜですか？"
+          de: "Warum ist der Score bei manchen CVEs leer?"
+          ko: "일부 CVE의 점수가 비어 있는 이유는 무엇입니까?"
+          pl: "Dlaczego niektóre CVE nie mają oceny?"
+          pt-br: "Por que a pontuação está em branco em alguns CVEs?"
+          pt-pt: "Porque é que a pontuação está vazia em alguns CVEs?"
         answer:
           en: |
             Blank means MITRE has no published CVSS vector for that record — NOT "low severity". Three common reasons:
@@ -60,6 +102,104 @@ id: x-cve-3-latest-cves-explained
             `report/cve.report.tsv` 的 Scored 列展示每年有多少 CVE 有分。2024+ 现代年份约 98% 有分；2000 年 0/1236——那年一条都没有分。
 
             优先级排定请搭配 EPSS（first.org/epss）+ CISA KEV（cisa.gov/known-exploited-vulnerabilities-catalog）：一条没 CVSS 分但进了 KEV 的 CVE 仍然是野外被利用的活跃漏洞。
+          es: |
+            En blanco significa que MITRE no tiene ningún vector CVSS publicado para ese registro, NO «gravedad baja». Hay tres motivos habituales:
+
+              1. Registros anteriores a 2017. CVSS v2.0 no se convirtió en estándar hasta 2007; muchas CNA tardaron otra década en adoptarlo de forma sistemática. Desde CVE-1999-0001 hasta ~CVE-2016-NNNN es frecuente que las puntuaciones estén vacías.
+
+              2. Las CNA pequeñas prescinden de ella. El proceso de asignación de CVE es gratuito y la mayoría de las CNA funcionan con voluntarios. Publicar un vector CVSS exige pasar las métricas de impacto por la calculadora; muchas CNA pequeñas no se molestan.
+
+              3. Identificadores reservados pero aún sin publicar. Cuando MITRE reserva un bloque para una CNA, el JSON puede existir pero carecer de `containers.cna.metrics[]`. Lo tratamos como scored: 0.
+
+            En `data/cve-YYYY.tsv`, estas filas tienen el campo de puntuación vacío; el parser conserva el vacío en lugar de escribir 0 o null para que puedas distinguir «sin datos» de «gravedad baja». En la tabla de los 10 últimos CVE, una puntuación vacía se muestra como `—`.
+
+            La columna Scored de report/cve.report.tsv muestra cuántos CVE de cada año tienen puntuación. En los años recientes (2024+), ~98% la tienen; en 2000 son 0/1236: ningún CVE de ese año tiene puntuación.
+
+            Para priorizar, combina CVSS con EPSS (first.org/epss) y CISA KEV (cisa.gov/known-exploited-vulnerabilities-catalog): un CVE sin puntuación CVSS pero presente en KEV se está explotando activamente.
+          ja: |
+            空欄は、そのレコードについて MITRE に公開済みの CVSS ベクトルがないことを意味します。「深刻度が低い」という意味ではありません。よくある理由は次の3つです。
+
+              1. 2017年より前のレコード。CVSS v2.0 が標準になったのは2007年で、その後10年ほどは多くの CNA が一貫して採用していませんでした。CVE-1999-0001 から ~CVE-2016-NNNN あたりまでは、スコアが空のものが頻繁にあります。
+
+              2. 小規模な CNA は省略する。CVE の採番は無料で、ほとんどの CNA はボランティアで運営されています。CVSS ベクトルを公開するには、影響の評価指標を計算ツールに入力する必要があり、小規模な CNA の多くはそこまで手をかけません。
+
+              3. 予約済みで未公開の ID。MITRE が CNA 向けに番号のブロックを予約した場合、JSON は存在していても `containers.cna.metrics[]` がないことがあります。これは scored: 0 として扱います。
+
+            `data/cve-YYYY.tsv` では、これらの行のスコアフィールドは空です。パーサーは 0 や null を書き込まず空のまま保持するため、「データなし」と「深刻度が低い」を区別できます。最新 CVE 10件の表では、空のスコアは `—` と表示されます。
+
+            report/cve.report.tsv の Scored 列は、各年の CVE のうちスコアがあるものの件数を示します。近年（2024+）は約98%にスコアがありますが、2000年は 0/1236 で、この年の CVE にはスコアが1件もありません。
+
+            優先順位付けには、CVSS に加えて EPSS（first.org/epss）と CISA KEV（cisa.gov/known-exploited-vulnerabilities-catalog）も併用してください。CVSS スコアがなくても KEV に掲載されている CVE は、実環境で実際に悪用されています。
+          de: |
+            Leer bedeutet, dass MITRE für diesen Eintrag keinen veröffentlichten CVSS-Vektor hat — NICHT „geringer Schweregrad“. Drei häufige Gründe:
+
+              1. Einträge von vor 2017. CVSS v2.0 wurde erst 2007 zum Standard; viele CNAs haben ihn ein weiteres Jahrzehnt lang nicht konsequent verwendet. CVE-1999-0001 bis etwa CVE-2016-NNNN haben häufig leere Scores.
+
+              2. Kleinere CNAs verzichten darauf. Die CVE-Vergabe ist kostenlos, und die meisten CNAs werden von Freiwilligen betrieben. Um einen CVSS-Vektor zu veröffentlichen, muss man den Rechner mit den Impact-Metriken durchlaufen; viele kleinere CNAs sparen sich das.
+
+              3. Reservierte, aber noch nicht veröffentlichte IDs. Wenn MITRE einen Block für eine CNA reserviert, kann das JSON bereits existieren, aber ohne `containers.cna.metrics[]`. Wir behandeln das als scored: 0.
+
+            In `data/cve-YYYY.tsv` haben diese Zeilen ein leeres score-Feld; der Parser behält den Leerwert bei, statt 0 oder null zu schreiben, damit Sie „keine Daten“ von „geringer Schweregrad“ unterscheiden können. In der Tabelle der neuesten 10 CVEs wird ein leerer Score als `—` dargestellt.
+
+            Die Spalte Scored in report/cve.report.tsv zeigt, wie viele CVEs eines Jahres überhaupt einen Score haben. Die neueren Jahrgänge (2024+) sind zu ~98 % bewertet; 2000 steht bei 0/1236 — keine CVE dieses Jahres hat einen Score.
+
+            Zur Priorisierung sollten Sie CVSS mit EPSS (first.org/epss) und CISA KEV (cisa.gov/known-exploited-vulnerabilities-catalog) kombinieren — eine CVE ohne CVSS-Score, die in KEV steht, wird trotzdem aktiv in freier Wildbahn ausgenutzt.
+          ko: |
+            빈칸은 MITRE에 해당 레코드의 공개된 CVSS 벡터가 없다는 뜻이며, "낮은 심각도"라는 뜻이 아닙니다. 흔한 이유는 세 가지입니다.
+
+              1. 2017년 이전 레코드. CVSS v2.0은 2007년에야 표준이 되었고, 많은 CNA가 그 후로도 10년 동안 일관되게 도입하지 않았습니다. CVE-1999-0001부터 ~CVE-2016-NNNN까지는 점수가 비어 있는 경우가 많습니다.
+
+              2. 소규모 CNA의 미참여. CVE 할당 절차는 무료이며 대부분의 CNA는 자원봉사로 운영됩니다. CVSS 벡터를 공개하려면 영향 지표를 계산기에 넣어 산출해야 하는데, 많은 소규모 CNA는 이 수고를 들이지 않습니다.
+
+              3. 예약되었지만 아직 공개되지 않은 ID. MITRE가 CNA에 ID 블록을 예약해 주면 JSON은 존재하지만 `containers.cna.metrics[]`가 없을 수 있습니다. 이 경우 scored: 0으로 처리합니다.
+
+            `data/cve-YYYY.tsv`에서 이러한 행은 score 필드가 비어 있습니다. 파서는 0이나 null을 쓰지 않고 빈 값을 그대로 유지하므로 "데이터 없음"과 "낮은 심각도"를 구분할 수 있습니다. 최신 CVE 10건 표에서는 빈 점수가 `—`로 표시됩니다.
+
+            report/cve.report.tsv의 Scored 열은 연도별로 점수가 있는 CVE가 몇 건인지 보여 줍니다. 최근 연도(2024+)는 ~98%에 점수가 있습니다. 2000년은 0/1236으로, 그해의 CVE에는 점수가 하나도 없습니다.
+
+            우선순위를 정할 때는 CVSS를 EPSS(first.org/epss) 및 CISA KEV(cisa.gov/known-exploited-vulnerabilities-catalog)와 함께 사용하십시오. CVSS 점수가 없더라도 KEV에 있는 CVE는 실제 환경에서 여전히 활발히 악용되고 있는 것입니다.
+          pl: |
+            Puste pole oznacza, że MITRE nie ma dla tego rekordu opublikowanego wektora CVSS, a NIE „niską istotność”. Trzy częste powody:
+
+              1. Rekordy sprzed 2017 roku. CVSS v2.0 stał się standardem dopiero w 2007 roku, a wiele CNA przez kolejną dekadę nie stosowało go konsekwentnie. Rekordy od CVE-1999-0001 do ~CVE-2016-NNNN często nie mają oceny.
+
+              2. Mniejsze CNA z tego rezygnują. Przydzielanie CVE jest bezpłatne, a większość CNA działa dzięki wolontariuszom. Żeby opublikować wektor CVSS, trzeba przepuścić metryki wpływu przez kalkulator, czym wiele mniejszych CNA nie zawraca sobie głowy.
+
+              3. Identyfikatory zarezerwowane, ale jeszcze nieopublikowane. Gdy MITRE rezerwuje pulę dla CNA, plik JSON może już istnieć, ale nie zawierać `containers.cna.metrics[]`. Traktujemy to jako scored: 0.
+
+            W `data/cve-YYYY.tsv` te wiersze mają puste pole oceny. Parser zostawia je puste, zamiast wpisywać 0 lub null, dzięki czemu odróżnisz „brak danych” od „niskiej istotności”. W tabeli 10 najnowszych CVE pusta ocena wyświetla się jako `—`.
+
+            Kolumna Scored w report/cve.report.tsv pokazuje, ile CVE z każdego roku w ogóle ma ocenę. W ostatnich rocznikach (2024+) oceniono ~98% rekordów, a w roku 2000 jest to 0/1236, czyli żadne CVE z tego roku nie ma oceny.
+
+            Przy ustalaniu priorytetów łącz CVSS z EPSS (first.org/epss) i CISA KEV (cisa.gov/known-exploited-vulnerabilities-catalog). CVE bez oceny CVSS, ale obecne w KEV, i tak jest aktywnie wykorzystywane w atakach.
+          pt-br: |
+            Em branco significa que a MITRE não tem nenhum vetor CVSS publicado para esse registro — NÃO "severidade baixa". Três motivos comuns:
+
+              1. Registros anteriores a 2017. O CVSS v2.0 só virou padrão em 2007; muitas CNAs não o adotaram de forma consistente por mais uma década. De CVE-1999-0001 até ~CVE-2016-NNNN, é frequente a pontuação estar vazia.
+
+              2. CNAs menores optam por não publicar. O processo de atribuição de CVE é gratuito e a maioria das CNAs é mantida por voluntários. Publicar um vetor CVSS exige rodar a calculadora sobre as métricas de impacto; muitas CNAs menores nem se dão ao trabalho.
+
+              3. IDs reservados, mas ainda não publicados. Quando a MITRE reserva um bloco para uma CNA, o JSON pode existir, mas sem `containers.cna.metrics[]`. Tratamos como scored: 0.
+
+            Em `data/cve-YYYY.tsv`, essas linhas têm o campo score vazio; o parser preserva o vazio em vez de gravar 0 ou null, para que você possa distinguir "sem dados" de "severidade baixa". Na tabela dos 10 CVEs mais recentes, uma pontuação vazia aparece como `—`.
+
+            A coluna Scored do report/cve.report.tsv mostra quantos CVEs de cada ano têm alguma pontuação. Os anos recentes (2024+) têm ~98% de pontuados; 2000 é 0/1236 — nenhum CVE desse ano tem pontuação.
+
+            Para priorizar, combine o CVSS com o EPSS (first.org/epss) e o CISA KEV (cisa.gov/known-exploited-vulnerabilities-catalog) — um CVE sem pontuação CVSS, mas presente no KEV, continua sendo ativamente explorado no mundo real.
+          pt-pt: |
+            Vazio significa que a MITRE não tem nenhum vetor CVSS publicado para esse registo — NÃO significa «gravidade baixa». Três motivos comuns:
+
+              1. Registos anteriores a 2017. O CVSS v2.0 só se tornou norma em 2007; muitas CNAs não o adotaram de forma consistente durante mais uma década. Do CVE-1999-0001 até ~CVE-2016-NNNN é frequente as pontuações estarem vazias.
+
+              2. As CNAs mais pequenas optam por não o fazer. O processo de atribuição de CVEs é gratuito e a maioria das CNAs é gerida por voluntários. Publicar um vetor CVSS exige executar a calculadora sobre as métricas de impacto; muitas CNAs mais pequenas não se dão a esse trabalho.
+
+              3. Identificadores reservados mas ainda não publicados. Quando a MITRE reserva um bloco para uma CNA, o JSON pode existir sem `containers.cna.metrics[]`. Tratamo-lo como scored: 0.
+
+            Em `data/cve-YYYY.tsv`, estas linhas têm o campo de pontuação vazio; o parser preserva o vazio em vez de escrever 0 ou null, para que possas distinguir «sem dados» de «gravidade baixa». Na tabela dos 10 CVEs mais recentes, uma pontuação vazia é apresentada como `—`.
+
+            A coluna Scored de report/cve.report.tsv mostra quantos CVEs de cada ano têm sequer uma pontuação. Os anos recentes (2024+) têm ~98% de CVEs pontuados; 2000 tem 0/1236 — nenhum dos CVEs desse ano tem pontuação.
+
+            Para definir prioridades, combina o CVSS com o EPSS (first.org/epss) e o CISA KEV (cisa.gov/known-exploited-vulnerabilities-catalog) — um CVE sem pontuação CVSS mas presente no KEV continua a ser ativamente explorado no mundo real.
         confidence: 9
         reference:
           - docs/3-latest-cves-explained.en.md
@@ -68,9 +208,23 @@ id: x-cve-3-latest-cves-explained
         question:
           en: Why does the CWE column show `(+2)` sometimes?
           cn: CWE 列有时显示 (+2) 是什么意思？
+          es: "¿Por qué la columna CWE muestra a veces `(+2)`?"
+          ja: "CWE 列に `(+2)` と表示されることがあるのはなぜですか？"
+          de: "Warum zeigt die Spalte CWE manchmal `(+2)`?"
+          ko: "CWE 열에 가끔 `(+2)`가 표시되는 이유는 무엇입니까?"
+          pl: "Dlaczego w kolumnie CWE czasem pojawia się `(+2)`?"
+          pt-br: "Por que a coluna CWE às vezes mostra `(+2)`?"
+          pt-pt: "Porque é que a coluna CWE mostra às vezes `(+2)`?"
         answer:
           en: The CVE references 3 CWE ids. The first is shown as a link; the count of additional ids is shown as `(+N)` so the column doesn't blow up.
           cn: 该 CVE 引用了 3 个 CWE id。第一个显示为链接；其他几个以 (+N) 形式显示，避免列宽爆炸。
+          es: "El CVE hace referencia a 3 identificadores CWE. El primero se muestra como enlace y el número de identificadores adicionales aparece como `(+N)` para que la columna no se desborde."
+          ja: "その CVE が3つの CWE ID を参照しているためです。列が長くなりすぎないように、1つ目をリンクとして表示し、残りの ID の件数を `(+N)` で示します。"
+          de: "Die CVE verweist auf 3 CWE-IDs. Die erste wird als Link angezeigt; die Anzahl der weiteren IDs erscheint als `(+N)`, damit die Spalte nicht ausufert."
+          ko: "해당 CVE가 CWE id 3개를 참조하기 때문입니다. 첫 번째는 링크로 표시하고, 열이 지나치게 넓어지지 않도록 나머지 id 개수는 `(+N)`으로 표시합니다."
+          pl: "Dane CVE odwołuje się do 3 identyfikatorów CWE. Pierwszy jest pokazany jako link, a liczba pozostałych jako `(+N)`, żeby kolumna się nie rozrastała."
+          pt-br: "O CVE referencia 3 IDs de CWE. O primeiro aparece como link; a quantidade de IDs adicionais aparece como `(+N)` para a coluna não estourar."
+          pt-pt: "O CVE referencia 3 identificadores CWE. O primeiro é apresentado como ligação; o número de identificadores adicionais é apresentado como `(+N)`, para que a coluna não fique enorme."
         confidence: 9
         reference:
           - docs/3-latest-cves-explained.en.md
@@ -79,9 +233,23 @@ id: x-cve-3-latest-cves-explained
         question:
           en: The description is truncated — where do I get the full text?
           cn: 描述被截断了——去哪看完整版？
+          es: "La descripción está truncada: ¿dónde consigo el texto completo?"
+          ja: "説明文が途中で切れています。全文はどこで読めますか？"
+          de: "Die Beschreibung ist abgeschnitten — wo finde ich den vollständigen Text?"
+          ko: "설명이 잘려 있는데 전문은 어디에서 볼 수 있습니까?"
+          pl: "Opis jest ucięty. Gdzie znajdę pełny tekst?"
+          pt-br: "A descrição está truncada — onde consigo o texto completo?"
+          pt-pt: "A descrição está truncada — onde posso obter o texto completo?"
         answer:
           en: Click the CVE id → NVD detail page → "Description" section. Or run `x cve detail CVE-YYYY-NNNN` for the raw upstream JSON.
           cn: 点 CVE id → NVD 详情页 → "Description" 段。或者跑 `x cve detail CVE-YYYY-NNNN` 看上游 JSON。
+          es: "Haz clic en el identificador CVE → página de detalle de NVD → sección «Description». O ejecuta `x cve detail CVE-YYYY-NNNN` para obtener el JSON original sin procesar."
+          ja: "CVE ID をクリックして NVD 詳細ページを開き、「Description」セクションを参照してください。または `x cve detail CVE-YYYY-NNNN` を実行すると、アップストリームの生の JSON を取得できます。"
+          de: "Klicken Sie auf die CVE-ID → NVD-Detailseite → Abschnitt „Description“. Oder führen Sie `x cve detail CVE-YYYY-NNNN` aus, um das unveränderte Upstream-JSON zu erhalten."
+          ko: "CVE id 클릭 → NVD 상세 페이지 → \"Description\" 섹션에서 볼 수 있습니다. 또는 `x cve detail CVE-YYYY-NNNN`을 실행하면 업스트림의 원본 JSON을 볼 수 있습니다."
+          pl: "Kliknij identyfikator CVE → strona szczegółów w NVD → sekcja „Description”. Możesz też uruchomić `x cve detail CVE-YYYY-NNNN`, aby zobaczyć surowy JSON ze źródła."
+          pt-br: "Clique no ID do CVE → página de detalhes do NVD → seção \"Description\". Ou execute `x cve detail CVE-YYYY-NNNN` para obter o JSON bruto do upstream."
+          pt-pt: "Clica no identificador CVE → página de detalhe da NVD → secção «Description». Ou executa `x cve detail CVE-YYYY-NNNN` para obteres o JSON original a montante."
         confidence: 9
         reference:
           - docs/3-latest-cves-explained.en.md
@@ -89,14 +257,35 @@ id: x-cve-3-latest-cves-explained
   - name:
       en: cvss
       cn: CVSS
+      es: "cvss"
+      ja: "CVSS"
+      de: "cvss"
+      ko: "cvss"
+      pl: "CVSS"
+      pt-br: "cvss"
+      pt-pt: "cvss"
     qa:
       - id: cvss-versions
         question:
           en: Which CVSS version is used?
           cn: 用哪个 CVSS 版本？
+          es: "¿Qué versión de CVSS se usa?"
+          ja: "どのバージョンの CVSS を使っていますか？"
+          de: "Welche CVSS-Version wird verwendet?"
+          ko: "어떤 CVSS 버전을 사용합니까?"
+          pl: "Której wersji CVSS używacie?"
+          pt-br: "Qual versão do CVSS é usada?"
+          pt-pt: "Que versão do CVSS é utilizada?"
         answer:
           en: Whichever is highest. v4.0 is preferred (current spec, 2023+), v3.1 is current de-facto standard, v3.0 is older v3 variant, v2.0 is legacy. We store the single highest number, not the full vector.
           cn: 哪个最高用哪个。v4.0 优先（当前规范，2023+），v3.1 是当前事实标准，v3.0 是更早的 v3 变体，v2.0 是遗留。我们只存最高的那个分数，不是完整向量。
+          es: "La que dé la puntuación más alta. v4.0 es la preferida (especificación actual, 2023+), v3.1 es el estándar de facto actual, v3.0 es una variante anterior de v3 y v2.0 está obsoleta. Guardamos un único número, el más alto, no el vector completo."
+          ja: "スコアが最も高いバージョンです。v4.0 は推奨される現行仕様（2023+）、v3.1 は現在の事実上の標準、v3.0 は v3 の旧版、v2.0 はレガシーです。保存するのは最も高い数値1つだけで、ベクトル全体は保存しません。"
+          de: "Die mit dem höchsten Wert. v4.0 wird bevorzugt (aktuelle Spezifikation, 2023+), v3.1 ist der derzeitige De-facto-Standard, v3.0 die ältere v3-Variante, v2.0 veraltet. Wir speichern nur den höchsten Zahlenwert, nicht den vollständigen Vektor."
+          ko: "가장 높은 점수를 사용합니다. v4.0은 권장 버전(현행 사양, 2023+), v3.1은 현재의 사실상 표준, v3.0은 이전 v3 변형, v2.0은 레거시입니다. 전체 벡터가 아니라 가장 높은 숫자 하나만 저장합니다."
+          pl: "Tej, która daje najwyższą ocenę. v4.0 to preferowana, aktualna specyfikacja (2023+), v3.1 to obecny standard de facto, v3.0 to starszy wariant v3, a v2.0 to wersja historyczna. Przechowujemy tylko jedną, najwyższą liczbę, a nie cały wektor."
+          pt-br: "A que tiver o valor mais alto. A v4.0 é a preferida (especificação atual, 2023+), a v3.1 é o padrão de fato hoje, a v3.0 é uma variante mais antiga da v3 e a v2.0 é legada. Armazenamos apenas o número mais alto, não o vetor completo."
+          pt-pt: "A que tiver o valor mais alto. A v4.0 é a preferida (especificação atual, 2023+), a v3.1 é a norma de facto atual, a v3.0 é a variante v3 mais antiga e a v2.0 é legada. Guardamos apenas o número mais alto, não o vetor completo."
         confidence: 9
         reference:
           - docs/3-latest-cves-explained.en.md
@@ -105,9 +294,23 @@ id: x-cve-3-latest-cves-explained
         question:
           en: Why is the score blank for some recent CVEs?
           cn: 为什么有些最近的 CVE 分是空的？
+          es: "¿Por qué algunos CVE recientes no tienen puntuación?"
+          ja: "最近の CVE の一部でスコアが空欄なのはなぜですか？"
+          de: "Warum ist der Score bei manchen neueren CVEs leer?"
+          ko: "일부 최신 CVE의 점수가 비어 있는 이유는 무엇입니까?"
+          pl: "Dlaczego niektóre niedawne CVE nie mają oceny?"
+          pt-br: "Por que a pontuação está em branco em alguns CVEs recentes?"
+          pt-pt: "Porque é que a pontuação está vazia em alguns CVEs recentes?"
         answer:
           en: The CNA never published a CVSS vector for that record. Not "low severity". Old CVEs (1999-2016) and smaller CNAs often leave the field empty.
           cn: 该 CNA 没发布 CVSS 向量。不是「严重度低」。早期 CVE（1999-2016）和较小的 CNA 经常留空。
+          es: "La CNA nunca publicó un vector CVSS para ese registro. No significa «gravedad baja». Los CVE antiguos (1999-2016) y las CNA pequeñas suelen dejar el campo vacío."
+          ja: "CNA がそのレコードの CVSS ベクトルを公開していないためです。「深刻度が低い」という意味ではありません。古い CVE（1999-2016）や小規模な CNA では、このフィールドが空のままのことがよくあります。"
+          de: "Die CNA hat für diesen Eintrag nie einen CVSS-Vektor veröffentlicht. Das heißt nicht „geringer Schweregrad“. Bei alten CVEs (1999-2016) und kleineren CNAs bleibt das Feld oft leer."
+          ko: "CNA가 해당 레코드의 CVSS 벡터를 공개한 적이 없기 때문입니다. \"낮은 심각도\"가 아닙니다. 오래된 CVE(1999-2016)와 소규모 CNA는 이 필드를 비워 두는 경우가 많습니다."
+          pl: "CNA nigdy nie opublikował wektora CVSS dla tego rekordu. To nie znaczy „niska istotność”. Stare CVE (1999-2016) i mniejsze CNA często zostawiają to pole puste."
+          pt-br: "A CNA nunca publicou um vetor CVSS para esse registro. Não é \"severidade baixa\". CVEs antigos (1999-2016) e CNAs menores costumam deixar o campo vazio."
+          pt-pt: "A CNA nunca publicou um vetor CVSS para esse registo. Não significa «gravidade baixa». Os CVEs antigos (1999-2016) e as CNAs mais pequenas deixam muitas vezes o campo vazio."
         confidence: 9
         reference:
           - docs/3-latest-cves-explained.en.md
@@ -115,14 +318,35 @@ id: x-cve-3-latest-cves-explained
   - name:
       en: patched
       cn: patched 字段
+      es: "parcheado"
+      ja: "patched"
+      de: "patched"
+      ko: "patched"
+      pl: "patched"
+      pt-br: "patched"
+      pt-pt: "patched"
     qa:
       - id: patched-zero
         question:
           en: If patched is 0, is it unpatched?
           cn: patched 是 0 是不是没修？
+          es: "Si patched es 0, ¿está sin parchear?"
+          ja: "patched が 0 なら、未修正ということですか？"
+          de: "Wenn patched 0 ist, ist die Schwachstelle dann ungepatcht?"
+          ko: "patched가 0이면 패치되지 않은 것입니까?"
+          pl: "Jeśli patched ma wartość 0, to czy poprawki nie ma?"
+          pt-br: "Se patched for 0, não há correção?"
+          pt-pt: "Se patched for 0, a vulnerabilidade está por corrigir?"
         answer:
           en: Not necessarily. Many CNAs publish a fix without populating the structured `solutions[]` field. The maintainer fixed it; MITRE has no machine-readable signal.
           cn: 不一定。很多 CNA 修了但没填这个结构化字段。维护者修了；MITRE 这边没有机器可读信号。
+          es: "No necesariamente. Muchas CNA publican una corrección sin rellenar el campo estructurado `solutions[]`. El responsable de mantenimiento lo ha corregido, pero MITRE no tiene ninguna señal legible por máquina."
+          ja: "そうとは限りません。多くの CNA は、構造化された `solutions[]` フィールドを埋めずに修正を公開しています。メンテナーは修正していても、MITRE には機械可読なシグナルがないという状態です。"
+          de: "Nicht unbedingt. Viele CNAs veröffentlichen einen Fix, ohne das strukturierte Feld `solutions[]` zu befüllen. Der Maintainer hat die Lücke behoben; MITRE hat nur kein maschinenlesbares Signal dafür."
+          ko: "반드시 그렇지는 않습니다. 많은 CNA가 구조화된 `solutions[]` 필드를 채우지 않은 채 수정 사항을 배포합니다. 메인테이너는 이미 수정했지만 MITRE에는 기계가 읽을 수 있는 신호가 없는 것입니다."
+          pl: "Niekoniecznie. Wiele CNA publikuje poprawkę, ale nie wypełnia ustrukturyzowanego pola `solutions[]`. Opiekun projektu naprawił błąd, tylko MITRE nie ma o tym sygnału w formie czytelnej maszynowo."
+          pt-br: "Não necessariamente. Muitas CNAs publicam uma correção sem preencher o campo estruturado `solutions[]`. O mantenedor corrigiu; a MITRE é que não tem nenhum sinal legível por máquina."
+          pt-pt: "Não necessariamente. Muitas CNAs publicam uma correção sem preencher o campo estruturado `solutions[]`. O responsável pela manutenção corrigiu o problema; a MITRE é que não tem nenhum sinal legível por máquina."
         confidence: 9
         reference:
           - docs/3-latest-cves-explained.en.md
@@ -131,9 +355,23 @@ id: x-cve-3-latest-cves-explained
         question:
           en: If patched is 1, am I safe?
           cn: patched 是 1 我就安全了吗？
+          es: "Si patched es 1, ¿estoy a salvo?"
+          ja: "patched が 1 なら安全ですか？"
+          de: "Wenn patched 1 ist, bin ich dann sicher?"
+          ko: "patched가 1이면 안전합니까?"
+          pl: "Jeśli patched ma wartość 1, to czy nic mi nie grozi?"
+          pt-br: "Se patched for 1, estou seguro?"
+          pt-pt: "Se patched for 1, estou em segurança?"
         answer:
           en: Not necessarily. `patched: 1` only means a fix exists upstream. Whether your pinned dependency version pulls the fix in is a separate question — that's `dependabot` / Renovate / `npm audit fix` territory.
           cn: 不一定。`patched: 1` 只代表上游有修复。你固定的依赖版本是不是拉到这个修复是另一个问题——那是 `dependabot` / Renovate / `npm audit fix` 的活儿。
+          es: "No necesariamente. `patched: 1` solo significa que existe una corrección en el proyecto de origen. Que la versión de la dependencia que tienes fijada incorpore esa corrección es otra cuestión: eso ya es terreno de `dependabot` / Renovate / `npm audit fix`."
+          ja: "そうとは限りません。`patched: 1` は、アップストリームに修正が存在することを意味するだけです。固定している依存関係のバージョンにその修正が取り込まれるかどうかは別の問題で、それは `dependabot` / Renovate / `npm audit fix` の領分です。"
+          de: "Nicht unbedingt. `patched: 1` bedeutet nur, dass upstream ein Fix existiert. Ob die von Ihnen gepinnte Version der Abhängigkeit den Fix enthält, ist eine andere Frage — ein Fall für `dependabot` / Renovate / `npm audit fix`."
+          ko: "반드시 그렇지는 않습니다. `patched: 1`은 업스트림에 수정 사항이 있다는 뜻일 뿐입니다. 고정해 둔 의존성 버전에 그 수정 사항이 반영되는지는 별개의 문제이며, 이는 `dependabot` / Renovate / `npm audit fix`의 영역입니다."
+          pl: "Niekoniecznie. `patched: 1` oznacza jedynie, że w projekcie źródłowym istnieje poprawka. To, czy przypięta przez ciebie wersja zależności ją zawiera, to osobna kwestia i zadanie dla `dependabot` / Renovate / `npm audit fix`."
+          pt-br: "Não necessariamente. `patched: 1` significa apenas que existe uma correção no upstream. Se a versão da dependência que você fixou inclui essa correção é outra história — isso é território do `dependabot` / Renovate / `npm audit fix`."
+          pt-pt: "Não necessariamente. `patched: 1` significa apenas que existe uma correção a montante. Se a versão da dependência que fixaste inclui essa correção é outra questão — isso já é território do `dependabot` / Renovate / `npm audit fix`."
         confidence: 9
         reference:
           - docs/3-latest-cves-explained.en.md

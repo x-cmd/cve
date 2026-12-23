@@ -4,14 +4,35 @@ id: x-cve-4-top-cwes-explained
   - name:
       en: ranking logic
       cn: 排序逻辑
+      es: "lógica de clasificación"
+      ja: "ランキングのロジック"
+      de: "Ranking-Logik"
+      ko: "순위 산정 로직"
+      pl: "zasady rankingu"
+      pt-br: "lógica de ranqueamento"
+      pt-pt: "lógica de classificação"
     qa:
       - id: how-join
         question:
           en: How does the CVE × CWE join work?
           cn: CVE × CWE join 是怎么做的？
+          es: "¿Cómo funciona el cruce CVE × CWE?"
+          ja: "CVE × CWE の結合はどのように行いますか？"
+          de: "Wie funktioniert der Join CVE × CWE?"
+          ko: "CVE × CWE 조인은 어떻게 동작합니까?"
+          pl: "Jak działa złączenie CVE × CWE?"
+          pt-br: "Como funciona o join CVE × CWE?"
+          pt-pt: "Como funciona o cruzamento CVE × CWE?"
         answer:
           en: Each CVE row has a `cwe` column with one or more ids (prefix stripped, joined by ;). We explode to one row per (CVE, CWE) pair. A CVE with cwe='79;352' contributes +1 to both CWE-79 and CWE-352.
           cn: 每条 CVE 行的 cwe 列有一个或多个 id（前缀去掉，分号连接）。展开成一行一个 (CVE, CWE) 对。一条 cwe='79;352' 的 CVE 同时给 CWE-79 和 CWE-352 各 +1。
+          es: "Cada fila de CVE tiene una columna `cwe` con uno o varios identificadores (sin prefijo y unidos por ;). La desglosamos en una fila por cada par (CVE, CWE). Un CVE con cwe='79;352' suma +1 tanto a CWE-79 como a CWE-352."
+          ja: "各 CVE の行には、1つ以上の ID を持つ `cwe` 列があります（接頭辞は除去し、; で連結）。これを (CVE, CWE) の組ごとに1行へ展開します。cwe='79;352' を持つ CVE は、CWE-79 と CWE-352 の両方に +1 されます。"
+          de: "Jede CVE-Zeile hat eine Spalte `cwe` mit einer oder mehreren IDs (Präfix entfernt, durch ; getrennt). Wir expandieren auf eine Zeile pro Paar (CVE, CWE). Eine CVE mit cwe='79;352' trägt jeweils +1 zu CWE-79 und CWE-352 bei."
+          ko: "각 CVE 행에는 하나 이상의 id가 담긴 `cwe` 열이 있습니다(접두사는 제거하고 ;로 연결). 이를 (CVE, CWE) 쌍마다 한 행이 되도록 펼칩니다. cwe='79;352'인 CVE는 CWE-79와 CWE-352에 각각 +1로 집계됩니다."
+          pl: "Każdy wiersz CVE ma kolumnę `cwe` z jednym lub kilkoma identyfikatorami (bez prefiksu, rozdzielonymi znakiem ;). Rozbijamy go na osobne wiersze dla każdej pary (CVE, CWE). CVE z cwe='79;352' dodaje +1 zarówno do CWE-79, jak i do CWE-352."
+          pt-br: "Cada linha de CVE tem uma coluna `cwe` com um ou mais IDs (sem o prefixo, separados por ;). Expandimos para uma linha por par (CVE, CWE). Um CVE com cwe='79;352' soma +1 tanto para o CWE-79 quanto para o CWE-352."
+          pt-pt: "Cada linha de CVE tem uma coluna `cwe` com um ou mais identificadores (sem prefixo, unidos por ;). Expandimos para uma linha por cada par (CVE, CWE). Um CVE com cwe='79;352' contribui com +1 tanto para CWE-79 como para CWE-352."
         confidence: 9
         reference:
           - docs/4-top-cwes-explained.en.md
@@ -20,9 +41,23 @@ id: x-cve-4-top-cwes-explained
         question:
           en: What's the difference between "by count" and "by mean CVSS"?
           cn: 「按数量」和「按平均 CVSS」有什么区别？
+          es: "¿Qué diferencia hay entre «por número» y «por CVSS medio»?"
+          ja: "「件数順」と「平均 CVSS 順」の違いは何ですか？"
+          de: "Was ist der Unterschied zwischen „nach Anzahl“ und „nach mittlerem CVSS“?"
+          ko: "\"by count\"와 \"by mean CVSS\"의 차이는 무엇입니까?"
+          pl: "Czym różni się ranking „według liczby” od rankingu „według średniej CVSS”?"
+          pt-br: "Qual é a diferença entre \"por contagem\" e \"por CVSS médio\"?"
+          pt-pt: "Qual é a diferença entre «por contagem» e «por CVSS médio»?"
         answer:
           en: 'By count: which CWE classes appear in the most CVEs? By mean CVSS: which CWE classes, when they ship, hurt the most? Eval Injection is rare but high-CVSS; XSS is common but medium-CVSS.'
           cn: 按数量：哪个 CWE 类别出现在最多 CVE 里？按平均 CVSS：哪个 CWE 类别一旦出现后果最严重？Eval 注入出现不多但分高；XSS 出现频繁但分中。
+          es: "Por número: ¿qué clases de CWE aparecen en más CVE? Por CVSS medio: ¿qué clases de CWE, cuando se cuelan en producción, hacen más daño? Eval Injection es poco frecuente pero tiene un CVSS alto; XSS es común pero tiene un CVSS medio."
+          ja: "件数順は、「どの CWE クラスが最も多くの CVE に現れるか」を示します。平均 CVSS 順は、「どの CWE クラスが、世に出てしまったときに最も痛手が大きいか」を示します。eval インジェクションはまれですが CVSS が高く、XSS はよくありますが CVSS は中程度です。"
+          de: "Nach Anzahl: Welche CWE-Klassen kommen in den meisten CVEs vor? Nach mittlerem CVSS: Welche CWE-Klassen tun am meisten weh, wenn sie ausgeliefert werden? Eval Injection ist selten, hat aber einen hohen CVSS; XSS ist häufig, hat aber einen mittleren CVSS."
+          ko: "건수 기준은 어떤 CWE 유형이 가장 많은 CVE에 나타나는지를 봅니다. 평균 CVSS 기준은 어떤 CWE 유형이 실제로 발생했을 때 피해가 가장 큰지를 봅니다. Eval Injection은 드물지만 CVSS가 높고, XSS는 흔하지만 CVSS가 중간 수준입니다."
+          pl: "Według liczby: które klasy CWE występują w największej liczbie CVE? Według średniej CVSS: które klasy CWE bolą najbardziej, gdy już trafią do kodu? Eval Injection zdarza się rzadko, ale ma wysoką ocenę CVSS; XSS jest powszechny, ale oceniany średnio."
+          pt-br: "Por contagem: quais classes de CWE aparecem no maior número de CVEs? Por CVSS médio: quais classes de CWE, quando chegam a produção, causam mais estrago? Eval Injection é rara, mas tem CVSS alto; XSS é comum, mas tem CVSS médio."
+          pt-pt: "Por contagem: que classes de CWE aparecem em mais CVEs? Por CVSS médio: que classes de CWE, quando chegam a produção, causam mais estragos? A Eval Injection é rara mas tem CVSS alto; o XSS é comum mas tem CVSS médio."
         confidence: 9
         reference:
           - docs/4-top-cwes-explained.en.md
@@ -31,9 +66,23 @@ id: x-cve-4-top-cwes-explained
         question:
           en: Why is the window "since 2024"?
           cn: 为什么窗口是「since 2024」？
+          es: "¿Por qué la ventana es «desde 2024»?"
+          ja: "期間が「2024年以降」なのはなぜですか？"
+          de: "Warum ist das Zeitfenster „seit 2024“?"
+          ko: "기간이 \"2024년 이후\"인 이유는 무엇입니까?"
+          pl: "Dlaczego okno to „od 2024 roku”?"
+          pt-br: "Por que a janela é \"desde 2024\"?"
+          pt-pt: "Porque é que a janela é «desde 2024»?"
         answer:
           en: Without a window, the all-years view is dominated by 2008-2018 CVEs — every SQL injection in the 2010 PHP era shows up, modern classes (LLM prompt injection, agent auth, MCP supply chain) never make the top. The since-2024 window reflects what engineers are getting wrong RIGHT NOW.
           cn: 不限窗口的话，全年份视图会被 2008-2018 的旧 CVE 占满——2010 年代 PHP 时代的 SQL 注入雪崩全在榜上，现代类别（LLM prompt 注入、agent 鉴权、MCP 供应链）永远上不了榜。since 2024 窗口反映工程师**现在**还在犯的错误。
+          es: "Sin una ventana, la vista con todos los años está dominada por los CVE de 2008-2018: aparecen todas las inyecciones SQL de la era PHP de 2010, y las clases modernas (inyección de prompts en LLM, autenticación de agentes, cadena de suministro de MCP) nunca llegan a los primeros puestos. La ventana desde 2024 refleja en qué se están equivocando los ingenieros AHORA MISMO."
+          ja: "期間を区切らないと、全期間の表示は2008-2018年の CVE に支配されてしまいます。2010年の PHP 時代の SQL インジェクションがすべて顔を出し、新しいクラス（LLM のプロンプトインジェクション、エージェント認証、MCP サプライチェーン）はいつまでも上位に入りません。2024年以降という期間は、エンジニアが「今まさに」何を間違えているかを反映します。"
+          de: "Ohne Zeitfenster dominieren in der Ansicht über alle Jahre die CVEs von 2008-2018 — jede SQL Injection aus der PHP-Ära um 2010 taucht auf, moderne Klassen (LLM Prompt Injection, Agent-Auth, MCP-Supply-Chain) schaffen es nie nach oben. Das Fenster seit 2024 zeigt, was Entwickler GENAU JETZT falsch machen."
+          ko: "기간을 제한하지 않으면 전체 연도 보기는 2008-2018년 CVE가 지배하게 됩니다. 2010년 PHP 시대의 SQL injection이 모조리 올라오고, 최신 유형(LLM prompt injection, 에이전트 인증, MCP 공급망)은 상위권에 오르지 못합니다. 2024년 이후 기간은 엔지니어들이 바로 지금 무엇을 잘못하고 있는지를 반영합니다."
+          pl: "Bez okna widok obejmujący wszystkie lata zdominowałyby CVE z lat 2008-2018: wypływa każde SQL injection z epoki PHP około 2010 roku, a nowe klasy (prompt injection w LLM, uwierzytelnianie agentów, łańcuch dostaw MCP) nigdy nie trafiają do czołówki. Okno od 2024 roku pokazuje, co inżynierowie psują WŁAŚNIE TERAZ."
+          pt-br: "Sem uma janela, a visão de todos os anos é dominada por CVEs de 2008-2018 — toda SQL injection da era PHP de 2010 aparece, e classes modernas (prompt injection em LLM, autenticação de agentes, cadeia de suprimentos MCP) nunca chegam ao topo. A janela desde 2024 reflete o que os engenheiros estão errando AGORA MESMO."
+          pt-pt: "Sem uma janela, a vista com todos os anos é dominada pelos CVEs de 2008-2018 — aparecem todas as injeções de SQL da era PHP de 2010, e as classes modernas (prompt injection em LLM, autenticação de agentes, cadeia de fornecimento MCP) nunca chegam ao topo. A janela desde 2024 reflete aquilo em que os engenheiros estão a falhar NESTE MOMENTO."
         confidence: 9
         reference:
           - docs/4-top-cwes-explained.en.md
@@ -42,9 +91,23 @@ id: x-cve-4-top-cwes-explained
         question:
           en: Why does the mean-CVSS ranking require ≥ 10 samples per CWE?
           cn: 为什么平均 CVSS 排名要求每个 CWE 至少 10 个样本？
+          es: "¿Por qué la clasificación por CVSS medio exige ≥ 10 muestras por CWE?"
+          ja: "平均 CVSS のランキングで、CWE ごとに ≥ 10 件のサンプルを必要とするのはなぜですか？"
+          de: "Warum verlangt das Ranking nach mittlerem CVSS ≥ 10 Stichproben pro CWE?"
+          ko: "평균 CVSS 순위에서 CWE당 샘플이 ≥ 10개여야 하는 이유는 무엇입니까?"
+          pl: "Dlaczego ranking według średniej CVSS wymaga ≥ 10 próbek na CWE?"
+          pt-br: "Por que o ranking por CVSS médio exige ≥ 10 amostras por CWE?"
+          pt-pt: "Porque é que a classificação por CVSS médio exige ≥ 10 amostras por CWE?"
         answer:
           en: A single CWE-506 Embedded Malicious Code CVE with score 9.8 would otherwise dominate the ranking — that's a single incident, not a class trend. The 10-sample floor suppresses single-CVE outliers and ensures the mean reflects a pattern.
           cn: 不设下限的话，一条 CWE-506 嵌入式恶意代码 CVE（9.8 分）会霸榜——那只是一个事件，不是类别趋势。10 样本下限压掉单 CVE 离群点，让平均分反映模式。
+          es: "De lo contrario, un único CVE de CWE-506 Embedded Malicious Code con una puntuación de 9.8 dominaría la clasificación, cuando se trata de un incidente aislado, no de una tendencia de esa clase. El mínimo de 10 muestras elimina los valores atípicos de un solo CVE y garantiza que la media refleje un patrón."
+          ja: "この条件がないと、スコア 9.8 の CWE-506（悪意のあるコードの埋め込み）の CVE が1件あるだけで、ランキングのトップを占めてしまいます。それは単発の事例であって、クラス全体の傾向ではありません。10件という下限により、CVE 1件だけの外れ値を抑え、平均がパターンを反映するようにしています。"
+          de: "Eine einzelne CVE zu CWE-506 Embedded Malicious Code mit Score 9.8 würde sonst das Ranking anführen — das ist ein einzelner Vorfall, kein Trend einer Klasse. Die Untergrenze von 10 Stichproben unterdrückt Ausreißer aus einzelnen CVEs und stellt sicher, dass der Mittelwert ein Muster widerspiegelt."
+          ko: "그렇지 않으면 점수가 9.8인 CWE-506 Embedded Malicious Code CVE 단 한 건이 순위를 장악하게 됩니다. 이는 개별 사고일 뿐 유형 전체의 추세가 아닙니다. 샘플 10개 하한은 단일 CVE 이상치를 억제하고 평균이 패턴을 반영하도록 보장합니다."
+          pl: "W przeciwnym razie jedno CVE z kategorii CWE-506 Embedded Malicious Code z oceną 9.8 zdominowałoby ranking, a to pojedynczy incydent, nie trend w całej klasie. Próg 10 próbek odsiewa pojedyncze wartości odstające i sprawia, że średnia odzwierciedla jakąś prawidłowość."
+          pt-br: "Sem isso, um único CVE de CWE-506 Embedded Malicious Code com pontuação 9.8 dominaria o ranking — isso é um incidente isolado, não uma tendência da classe. O piso de 10 amostras suprime outliers de um só CVE e garante que a média reflita um padrão."
+          pt-pt: "Caso contrário, um único CVE de CWE-506 Embedded Malicious Code com pontuação 9.8 dominaria a classificação — é um incidente isolado, não uma tendência da classe. O mínimo de 10 amostras elimina os valores atípicos de um só CVE e garante que a média reflete um padrão."
         confidence: 9
         reference:
           - docs/4-top-cwes-explained.en.md
@@ -52,14 +115,35 @@ id: x-cve-4-top-cwes-explained
   - name:
       en: stability
       cn: 稳定性
+      es: "estabilidad"
+      ja: "安定性"
+      de: "Stabilität"
+      ko: "안정성"
+      pl: "stabilność"
+      pt-br: "estabilidade"
+      pt-pt: "estabilidade"
     qa:
       - id: rankings-shift
         question:
           en: Why do the rankings shift every CI run?
           cn: 为什么排名每次 CI 跑都会变？
+          es: "¿Por qué cambian las clasificaciones en cada ejecución de la CI?"
+          ja: "CI を実行するたびにランキングが変わるのはなぜですか？"
+          de: "Warum verschieben sich die Rankings bei jedem CI-Lauf?"
+          ko: "CI를 실행할 때마다 순위가 바뀌는 이유는 무엇입니까?"
+          pl: "Dlaczego rankingi zmieniają się przy każdym uruchomieniu CI?"
+          pt-br: "Por que os rankings mudam a cada execução do CI?"
+          pt-pt: "Porque é que as classificações mudam em cada execução da CI?"
         answer:
           en: Two reasons: (1) new CVEs landing (~50-200 per day in 2026) may reference new CWE ids or reinforce existing ones; (2) CNAs can re-classify CVEs by updating `problemTypes[]` (e.g. adding CWE-862 to a CVE that originally had only CWE-79).
           cn: 两种原因：(1) 新 CVE 入库（2026 年每天 50-200 条）可能引用新 CWE id 或加强现有类别；(2) CNA 可以通过更新 `problemTypes[]` 给 CVE 重新分类（例如给原本只有 CWE-79 的 CVE 加上 CWE-862）。
+          es: "Por dos motivos: (1) los CVE nuevos que van llegando (~50-200 al día en 2026) pueden hacer referencia a identificadores CWE nuevos o reforzar los existentes; (2) las CNA pueden reclasificar CVE actualizando `problemTypes[]` (p. ej., añadiendo CWE-862 a un CVE que al principio solo tenía CWE-79)."
+          ja: "理由は2つあります。(1) 新たに登録される CVE（2026年は1日あたり約50-200件）が、新しい CWE ID を参照したり、既存の ID の件数を増やしたりします。(2) CNA は `problemTypes[]` を更新して CVE を再分類できます（例: もともと CWE-79 しかなかった CVE に CWE-862 を追加する）。"
+          de: "Aus zwei Gründen: (1) Neu eintreffende CVEs (~50-200 pro Tag im Jahr 2026) können auf neue CWE-IDs verweisen oder bestehende verstärken; (2) CNAs können CVEs neu klassifizieren, indem sie `problemTypes[]` aktualisieren (z. B. CWE-862 zu einer CVE hinzufügen, die ursprünglich nur CWE-79 hatte)."
+          ko: "두 가지 이유가 있습니다. (1) 새로 등록되는 CVE(2026년 기준 하루 ~50-200건)가 새 CWE id를 참조하거나 기존 id의 비중을 높일 수 있습니다. (2) CNA가 `problemTypes[]`를 갱신하여 CVE를 재분류할 수 있습니다(예: 원래 CWE-79만 있던 CVE에 CWE-862 추가)."
+          pl: "Z dwóch powodów: (1) napływające nowe CVE (~50-200 dziennie w 2026 roku) mogą odwoływać się do nowych identyfikatorów CWE lub wzmacniać istniejące; (2) CNA mogą zmieniać klasyfikację CVE, aktualizując `problemTypes[]` (np. dodając CWE-862 do CVE, które początkowo miało tylko CWE-79)."
+          pt-br: "Por dois motivos: (1) novos CVEs que chegam (~50-200 por dia em 2026) podem referenciar novos IDs de CWE ou reforçar os existentes; (2) as CNAs podem reclassificar CVEs atualizando `problemTypes[]` (por exemplo, adicionando CWE-862 a um CVE que originalmente tinha só CWE-79)."
+          pt-pt: "Por dois motivos: (1) os novos CVEs que vão chegando (~50-200 por dia em 2026) podem referenciar novos identificadores CWE ou reforçar os já existentes; (2) as CNAs podem reclassificar CVEs atualizando `problemTypes[]` (p. ex. acrescentando CWE-862 a um CVE que originalmente só tinha CWE-79)."
         confidence: 9
         reference:
           - docs/4-top-cwes-explained.en.md
@@ -68,9 +152,23 @@ id: x-cve-4-top-cwes-explained
         question:
           en: Can I see how the rankings changed historically?
           cn: 能看到排名的历史变化吗？
+          es: "¿Puedo ver cómo han cambiado las clasificaciones a lo largo del tiempo?"
+          ja: "ランキングの過去の変化は確認できますか？"
+          de: "Kann ich sehen, wie sich die Rankings im Lauf der Zeit verändert haben?"
+          ko: "순위가 과거에 어떻게 변했는지 볼 수 있습니까?"
+          pl: "Czy mogę zobaczyć, jak rankingi zmieniały się w czasie?"
+          pt-br: "Posso ver como os rankings mudaram ao longo do tempo?"
+          pt-pt: "Posso ver como as classificações mudaram ao longo do tempo?"
         answer:
           en: Yes — `git log -- report/cwe.top100.by-cve-count.since-2024.report.tsv`. Each CI run commits the regenerated report to main.
           cn: 能——`git log -- report/cwe.top100.by-cve-count.since-2024.report.tsv`。每次 CI 跑都会把重新生成的 report commit 到 main。
+          es: "Sí: `git log -- report/cwe.top100.by-cve-count.since-2024.report.tsv`. Cada ejecución de la CI hace commit del informe regenerado en main."
+          ja: "はい。`git log -- report/cwe.top100.by-cve-count.since-2024.report.tsv` で確認できます。CI は実行のたびに、再生成したレポートを main にコミットします。"
+          de: "Ja — `git log -- report/cwe.top100.by-cve-count.since-2024.report.tsv`. Jeder CI-Lauf committet den neu erzeugten Report auf main."
+          ko: "볼 수 있습니다. `git log -- report/cwe.top100.by-cve-count.since-2024.report.tsv`를 사용하십시오. CI를 실행할 때마다 다시 생성한 리포트를 main에 커밋합니다."
+          pl: "Tak: `git log -- report/cwe.top100.by-cve-count.since-2024.report.tsv`. Każde uruchomienie CI commituje wygenerowany na nowo raport do main."
+          pt-br: "Sim — `git log -- report/cwe.top100.by-cve-count.since-2024.report.tsv`. Cada execução do CI faz commit do relatório regenerado na main."
+          pt-pt: "Sim — `git log -- report/cwe.top100.by-cve-count.since-2024.report.tsv`. Cada execução da CI faz commit do relatório regenerado em main."
         confidence: 9
         reference:
           - docs/4-top-cwes-explained.en.md
